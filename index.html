@@ -1975,7 +1975,7 @@
         .f2 {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 14px;
+            gap: 0 14px; /* .fg already spaces the rows */
         }
 
         .fg {
@@ -6533,16 +6533,26 @@
                     <div class="form glass rv">
                         <h3>Tell me about your project</h3>
                         <form id="ctForm" novalidate>
+                            <input type="hidden" name="time" /><!-- filled in on submit, shown in the email -->
                             <div class="f2">
                                 <div class="fg"><input class="fi" type="text" id="fn" name="name" placeholder="Name"
                                         autocomplete="name" required /><label class="fl" for="fn">Your name</label>
                                 </div>
                                 <div class="fg"><input class="fi" type="email" id="fe" name="email" placeholder="Email"
-                                        autocomplete="email" required /><label class="fl" for="fe">Email address</label>
+                                        autocomplete="email" pattern="[^\s@]+@[^\s@]+\.[^\s@]{2,}" required /><label
+                                        class="fl" for="fe">Email address</label>
                                 </div>
                             </div>
-                            <div class="fg"><input class="fi" type="text" id="fs" name="subject"
-                                    placeholder="Subject" /><label class="fl" for="fs">Subject</label></div>
+                            <div class="f2">
+                                <!-- 7 to 15 digits, with an optional + and the usual spaces, dots, dashes or brackets -->
+                                <div class="fg"><input class="fi" type="tel" id="fp" name="phone" placeholder="Phone"
+                                        autocomplete="tel" pattern="[\s\(]*\+?([\s\(\)\.\-]*[0-9]){7,15}"
+                                        required /><label class="fl" for="fp">Phone number</label>
+                                </div>
+                                <div class="fg"><input class="fi" type="text" id="fs" name="subject"
+                                        placeholder="Subject" /><label class="fl" for="fs">Subject</label>
+                                </div>
+                            </div>
                             <div class="fg"><textarea class="fi" id="fm" name="message" placeholder="Message"
                                     required></textarea><label class="fl" for="fm">Your message</label></div>
                             <button type="submit" class="btn btn-neon"><i class="fa-solid fa-paper-plane"
@@ -6732,13 +6742,21 @@
 
             /* ---------- Contact form (EmailJS) ---------- */
             const form = $("#ctForm"), fMsg = $("#fMsg");
+            const hints = { // [left empty, filled in wrong]
+                name: ["Please add your name."],
+                email: ["Please add your email address.", "Please enter a valid email, like name@example.com."],
+                phone: ["Please add your phone number.", "Please enter a valid phone number, like +91 98765 43210."],
+                message: ["Please add a message."]
+            };
             form.addEventListener("submit", (e) => {
                 e.preventDefault();
                 fMsg.className = "f-msg"; fMsg.textContent = "";
-                if (!form.checkValidity()) {
+                form.querySelectorAll(".fi").forEach(f => f.value = f.value.trim()); // spaces alone don't count as an answer
+                const bad = form.querySelector(":invalid");
+                if (bad) {
                     fMsg.className = "f-msg err";
-                    fMsg.textContent = "Please add your name, a valid email and a message.";
-                    form.querySelector(":invalid")?.focus();
+                    fMsg.textContent = hints[bad.name][bad.validity.valueMissing ? 0 : 1];
+                    bad.focus();
                     return;
                 }
                 if (!window.emailjs) {
@@ -6749,6 +6767,7 @@
                 const btn = form.querySelector("button[type=submit]");
                 btn.disabled = true;
                 btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin" aria-hidden="true"></i> Sending…';
+                form.elements.time.value = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }) + " IST";
                 emailjs.init({ publicKey: "XwpEK56S-qhUDmPz4" });
                 emailjs.sendForm("service_0d3hnjr", "template_re98en6", form)
                     .then(() => emailjs.sendForm("service_0d3hnjr", "template_dpxivoe", form))
