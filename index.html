@@ -1,6 +1,6 @@
 <!doctype html>
-<!-- Christmas theme: remove class="xmas" to switch back to the regular look -->
-<html lang="en" class="xmas">
+<!-- Seasonal theme: class="newyear" for New Year, class="xmas" for Christmas, no class for the regular look -->
+<html lang="en" class="newyear">
 
 <head>
     <meta charset="UTF-8" />
@@ -15,7 +15,7 @@
     <meta name="author" content="Sourav Dan" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://soudev.in/" />
-    <meta name="theme-color" content="#030617" />
+    <meta name="theme-color" content="#0B0308" />
     <meta name="color-scheme" content="dark" />
 
     <meta property="og:type" content="website" />
@@ -2607,6 +2607,3125 @@
             transform: rotate(-20deg);
             filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .45));
         }
+
+        /* =====================================================================
+       NEW YEAR THEME — active while <html> has class "newyear"
+    ===================================================================== */
+        html:not(.newyear) .ny-only,
+        .newyear .std-only {
+            display: none;
+        }
+
+        :root.newyear {
+            --bg: #0E0409;
+            --bg-2: #2A0B18;
+            --ink: #F7F4EC;
+            --muted: #DDB9BC;
+            --dim: #B58D93;
+            --cyan: #FFD98A;
+            --blue: #FF4F4A;
+            --violet: #FF8FA0;
+            --c1: 255, 217, 138;
+            --c2: 255, 79, 74;
+            --c3: 194, 37, 92;
+            --grad: linear-gradient(110deg, #E93A3C 0%, #D01A39 55%, #A30D31 100%);
+            --foil: linear-gradient(100deg, #FFF3D2 0%, #FFD98A 48%, #F7A860 100%);
+            --glass: rgba(255, 170, 160, .07);
+            --neon: 0 0 0 1px rgba(255, 217, 138, .22), 0 8px 30px -8px rgba(230, 40, 60, .6);
+            --line: rgba(255, 175, 165, .15);
+        }
+
+        /* ---------- Shared pieces, restyled ---------- */
+        .newyear .nav-pill a.active,
+        .newyear .dock a.active,
+        .newyear .ct-mail b i,
+        .newyear .logo-mark {
+            color: #FFF6EA;
+            background: var(--grad);
+            box-shadow: 0 6px 20px -6px rgba(230, 40, 60, .8);
+        }
+
+        .newyear .logo-mark {
+            border-color: rgba(255, 217, 138, .5);
+        }
+
+        .newyear .btn-neon {
+            color: #FFF6EA;
+            box-shadow: 0 14px 36px -14px rgba(230, 40, 60, .75), inset 0 1px 0 rgba(255, 255, 255, .28);
+        }
+
+        .newyear .btn-neon:hover {
+            box-shadow: 0 0 0 4px rgba(255, 217, 138, .22), 0 18px 44px -12px rgba(240, 50, 66, .85);
+        }
+
+        .newyear .av,
+        .newyear .edu-ic {
+            color: #FFF6EA;
+        }
+
+        .newyear .sec-title .o,
+        .newyear .ct-big .o,
+        .newyear .hero-name .l2>span {
+            color: transparent;
+            -webkit-text-stroke: 0;
+            text-shadow: none;
+            filter: none;
+            background: var(--foil);
+            -webkit-background-clip: text;
+            background-clip: text;
+        }
+
+        .newyear .sec-title .o,
+        .newyear .ct-big .o {
+            padding-bottom: .14em;
+            -webkit-box-decoration-break: clone;
+            box-decoration-break: clone;
+        }
+
+        .newyear .logo-mark {
+            text-shadow: none;
+        }
+
+        .newyear .t-neon {
+            background: linear-gradient(135deg, rgba(233, 58, 60, .8), rgba(140, 12, 46, .7));
+            border-color: rgba(255, 217, 138, .35);
+        }
+
+        .newyear .sv {
+            background: linear-gradient(135deg, rgba(60, 14, 30, .96), rgba(24, 6, 15, .97));
+        }
+
+        .newyear .sv:nth-child(3n+1) {
+            --c: #E23A3F !important;
+        }
+
+        .newyear .sv:nth-child(3n+2) {
+            --c: #D98A2B !important;
+        }
+
+        .newyear .sv:nth-child(3n) {
+            --c: #C2255C !important;
+        }
+
+        .newyear .pj:nth-of-type(odd) {
+            --a: rgba(255, 190, 100, .5) !important;
+            --b: rgba(120, 14, 40, .6) !important;
+        }
+
+        .newyear .pj:nth-of-type(even) {
+            --a: rgba(255, 70, 80, .5) !important;
+            --b: rgba(255, 190, 100, .35) !important;
+        }
+
+        .newyear .mock-chart [stroke]:not([stroke="none"]) {
+            stroke: #FFD98A;
+        }
+
+        .newyear .mock-chart g[fill]:not([fill="none"]) {
+            fill: rgba(255, 217, 138, .28);
+        }
+
+        .newyear .mock-chart circle {
+            fill: #FFD98A;
+        }
+
+        .newyear .mock-chart stop:first-child {
+            stop-color: rgba(255, 217, 138, .45);
+        }
+
+        .newyear .mock-chart stop:last-child {
+            stop-color: rgba(255, 217, 138, 0);
+        }
+
+        .newyear .music-btn {
+            color: #FFD98A;
+            background: rgba(40, 8, 20, .85);
+            border-color: rgba(255, 217, 138, .45);
+        }
+
+        .newyear .music-btn:hover {
+            box-shadow: 0 0 24px rgba(255, 217, 138, .35);
+        }
+
+        .newyear .music-btn .eq i {
+            background: #FFD98A;
+            box-shadow: none;
+        }
+
+        /* keeps the logo and menu readable over content while scrolling */
+        .newyear #nav::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            inset: -18px 0 auto;
+            height: 98px;
+            background: linear-gradient(180deg, rgba(14, 4, 9, .92) 20%, rgba(14, 4, 9, 0));
+        }
+
+        /* ---------- Home: night sky over the bridge ---------- */
+        .newyear #hero {
+            --water: 116px;
+            min-height: max(100vh, 760px);
+            min-height: max(100svh, 760px);
+            gap: 16px;
+            padding: 100px 0 calc(var(--water) + 64px);
+            background:
+                linear-gradient(180deg, #0B0308 0%, #1C0712 36%, #43101F 60%, #741A2B 77%, #B8323A 90%, #F2784F 100%) 0 0 / 100% calc(100% - var(--water)) no-repeat,
+                #14050C;
+        }
+
+        .newyear #blob,
+        .newyear #hero::after,
+        .newyear .scroll-cue {
+            display: none;
+        }
+
+        #nySky {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .newyear .hero-mid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+            gap: 24px;
+            align-items: center;
+        }
+
+        .newyear .hero-name {
+            margin: 0;
+            font-size: clamp(56px, 9.5vw, 138px);
+            letter-spacing: -0.022em;
+            line-height: .92;
+        }
+
+        .newyear .hero-name .l1>span {
+            color: var(--ink);
+            text-shadow: none;
+        }
+
+        .newyear .hero-name .l2 {
+            text-align: left;
+        }
+
+        .newyear .hero-name .l2>span {
+            padding-right: .06em;
+        }
+
+        .ny-stage {
+            height: clamp(150px, 19vw, 280px);
+        }
+
+        .newyear .hero-foot {
+            grid-template-columns: minmax(0, 1fr) minmax(0, 500px);
+        }
+
+        .newyear .hero-desc {
+            color: #F6E3E1;
+        }
+
+        .newyear .typed {
+            text-shadow: none;
+        }
+
+        /* stats sit on the water */
+        .newyear .hud {
+            position: absolute;
+            right: 32px;
+            bottom: calc(-64px - var(--water) + 22px);
+            width: auto;
+            max-width: none;
+            grid-template-columns: repeat(3, auto);
+            gap: 0;
+            padding: 0;
+            border: 0;
+            border-radius: 0;
+            background: none;
+            box-shadow: none;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+        }
+
+        .newyear .hud div {
+            padding: 0 22px;
+        }
+
+        .newyear .hud div:last-child {
+            padding-right: 0;
+        }
+
+        /* countdown */
+        .ny-count {
+            border-radius: 26px;
+            padding: 18px;
+            background: rgba(28, 7, 16, .88);
+            border: 1px solid rgba(255, 217, 138, .22);
+            box-shadow: 0 30px 60px -24px rgba(0, 0, 0, .7);
+        }
+
+        .ny-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .ny-label {
+            font-family: var(--ff-d);
+            font-weight: 600;
+            font-size: 16px;
+            letter-spacing: -0.02em;
+            padding-left: 4px;
+        }
+
+        .ny-fire {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            height: 44px;
+            padding: 0 16px;
+            border-radius: 100px;
+            border: 1px solid rgba(255, 217, 138, .4);
+            background: rgba(255, 217, 138, .1);
+            color: #FFE7B4;
+            font-size: 14px;
+            font-weight: 700;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: background .3s, transform .3s var(--ease);
+        }
+
+        .ny-fire:hover {
+            background: rgba(255, 217, 138, .2);
+        }
+
+        .ny-fire:active {
+            transform: scale(.96);
+        }
+
+        .ny-clock {
+            display: grid;
+            grid-auto-flow: column;
+            grid-auto-columns: 1fr;
+            gap: 8px;
+        }
+
+        .ny-clock[hidden],
+        .ny-clock [hidden],
+        .ny-year[hidden] {
+            display: none;
+        }
+
+        .ny-clock div {
+            border-radius: 16px;
+            padding: 12px 6px 10px;
+            text-align: center;
+            background: rgba(255, 150, 140, .1);
+            overflow: hidden;
+        }
+
+        .ny-clock b {
+            display: flex;
+            justify-content: center;
+            font-family: var(--ff-d);
+            font-weight: 700;
+            font-size: clamp(28px, 3vw, 42px);
+            line-height: 1.1;
+        }
+
+        /* fixed-width digits so the clock never jitters */
+        .ny-clock b span {
+            width: .86em;
+            text-align: center;
+        }
+
+        .ny-clock small {
+            color: var(--muted);
+            font-size: 12.5px;
+            font-weight: 600;
+        }
+
+        .ny-year {
+            padding: 4px;
+        }
+
+        .ny-year p {
+            color: var(--muted);
+            font-size: 15.5px;
+            margin-bottom: 12px;
+        }
+
+        .ny-year b {
+            color: var(--ink);
+        }
+
+        .ny-year a {
+            color: var(--cyan);
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        .ny-year .bar i {
+            width: var(--w, 0%);
+            min-width: 6px;
+            box-shadow: none;
+        }
+
+        /* ---------- Contact finale ---------- */
+        .newyear .ct-big {
+            font-size: clamp(38px, 8.6vw, 132px);
+            letter-spacing: -0.03em;
+            line-height: 1;
+            margin-bottom: 40px;
+        }
+
+        .newyear .ft-word {
+            font-size: clamp(56px, 18.4vw, 270px);
+            letter-spacing: -0.05em;
+            line-height: 1;
+            -webkit-text-stroke: 0;
+            background: linear-gradient(180deg, rgba(255, 217, 138, .34), rgba(255, 154, 92, .04) 88%);
+            -webkit-background-clip: text;
+            background-clip: text;
+        }
+
+        @media (max-width: 1100px) {
+            .newyear .hero-foot {
+                grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+            }
+        }
+
+        @media (max-width: 1000px) {
+            .nav-pill a {
+                padding: 9px 12px;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .newyear #hero {
+                --water: 104px;
+                padding-top: 92px;
+                gap: 26px;
+            }
+
+            .newyear .hero-mid,
+            .newyear .hero-foot {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .newyear .hero-mid {
+                gap: 18px;
+            }
+
+            .ny-stage {
+                order: -1;
+                height: clamp(110px, 32vw, 230px);
+            }
+
+            .newyear .hero-name {
+                font-size: clamp(52px, 18.5vw, 150px);
+            }
+
+            .newyear .hud {
+                left: 20px;
+                right: 20px;
+                justify-self: stretch;
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .newyear .hud div {
+                padding: 0 8px 0 14px;
+            }
+
+            .newyear .hud div:first-child {
+                padding-left: 0;
+            }
+        }
+
+        @media (max-width: 640px) {
+
+            /* keep the email address on one line */
+            .ct-mail {
+                padding: 22px;
+            }
+
+            .ct-mail b {
+                font-size: clamp(11px, 3.45vw, 20px);
+                gap: 10px;
+            }
+
+            .ct-mail b i {
+                width: 40px;
+                height: 40px;
+                font-size: 15px;
+            }
+
+            .newyear .hero-meta p {
+                font-size: 14px;
+                text-wrap: balance;
+            }
+
+            .ny-count {
+                padding: 14px;
+                border-radius: 22px;
+            }
+
+            .ny-label {
+                font-size: 14px;
+            }
+
+            .ny-fire {
+                padding: 0 13px;
+                font-size: 13px;
+            }
+        }
+
+        /* =====================================================================
+       NEW YEAR, FULL PAGE — animated + compact layout (same "newyear" class)
+    ===================================================================== */
+        @property --ny-turn {
+            syntax: "<angle>";
+            inherits: false;
+            initial-value: 0deg;
+        }
+
+        :root.newyear {
+            --card: rgba(38, 10, 21, .9);
+            --truss: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='18' fill='none' stroke='%23FFC98A'%3E%3Cpath d='M0 3H44M0 16.5H44' stroke-width='1.6'/%3E%3Cpath d='M.5 3V16M22 3V16M22 3L.5 9.7L22 16M22 3L43.5 9.7L22 16' stroke-width='.9' opacity='.75'/%3E%3C/svg%3E");
+            --spark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24' stroke-linecap='round'%3E%3Cpath d='M0-11V11M-11 0H11M-6-6L6 6M6-6L-6 6' stroke='%23FFC25C' stroke-width='1.3'/%3E%3Cpath d='M-3-8L3 8M8-3L-8 3' stroke='%23FFF3D2' stroke-width='.8'/%3E%3Ccircle r='3.2' fill='%23fff'/%3E%3C/svg%3E");
+            --burst: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100' fill='none' stroke-linecap='round' stroke-width='3'%3E%3Cpath d='M0-34V-46M0 34V46M34 0H46M-34 0H-46' stroke='%23FFD98A'/%3E%3Cpath d='M24-24L33-33M-24 24L-33 33M24 24L33 33M-24-24L-33-33' stroke='%23FF6B5E'/%3E%3Cpath d='M13-32L16-40M-13-32L-16-40M13 32L16 40M-13 32L-16 40M32-13L40-16M32 13L40 16M-32-13L-40-16M-32 13L-40 16' stroke='%23FFF3D2' stroke-width='2'/%3E%3C/svg%3E");
+            scroll-padding-top: 36px;
+        }
+
+        /* ---------- The city stays behind the whole page ---------- */
+        .newyear canvas.webgl {
+            display: none;
+        }
+
+        .newyear .bg-glow {
+            background: linear-gradient(180deg, #0C0308 0%, #1C0712 40%, #3E0F20 70%, #6B182B 88%, #A83238 100%);
+        }
+
+        #nyAir {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            height: 100lvh;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* the page's fuse: burns as you scroll, sets off the finale at the end */
+        #nyFuse {
+            position: fixed;
+            inset: 5px 0 auto;
+            height: 3px;
+            z-index: 1100;
+            pointer-events: none;
+            background: rgba(255, 217, 138, .14);
+        }
+
+        #nyFuse i {
+            position: absolute;
+            inset: 0;
+            transform: scaleX(0);
+            transform-origin: 0 50%;
+            background: linear-gradient(90deg, rgba(255, 107, 94, .25), #FF9A5C 70%, #FFF3D2);
+        }
+
+        #nyFuse b {
+            position: absolute;
+            left: -13px;
+            top: -11px;
+            width: 26px;
+            height: 26px;
+        }
+
+        #nyFuse b::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: var(--spark) center / contain no-repeat;
+            filter: drop-shadow(0 0 6px #FFB84D);
+            animation: ny-flicker .42s linear infinite;
+        }
+
+        @keyframes ny-flicker {
+            0% { transform: rotate(0) scale(1); }
+            25% { transform: rotate(32deg) scale(.68); }
+            50% { transform: rotate(70deg) scale(1.12); }
+            75% { transform: rotate(104deg) scale(.8); }
+            100% { transform: rotate(140deg) scale(1); }
+        }
+
+        /* ---------- Compact rhythm ---------- */
+        .newyear .section,
+        .newyear .hs:not(.pinned) .hs-sticky {
+            padding: 74px 0;
+        }
+
+        .newyear #projects {
+            padding: 0;
+        }
+
+        .newyear .sec-top {
+            margin-bottom: 16px;
+            gap: 8px 30px;
+        }
+
+        .newyear .sec-title {
+            font-size: clamp(30px, 4.2vw, 56px);
+            letter-spacing: -0.03em;
+        }
+
+        .newyear .sec-note {
+            max-width: 480px;
+            font-size: 16px;
+            color: #EBCFD0;
+            text-shadow: 0 0 4px #1C0712, 0 0 14px #1C0712;
+        }
+
+        .newyear .sec-title .o,
+        .newyear .ct-big .o,
+        .newyear .hero-name .l2>span {
+            background: linear-gradient(100deg, #FF8A5C 0%, #FF4F4A 28%, #FFE9BF 48%, #FF7A55 62%, #FF4146 100%) 0 0 / 240% 100%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: ny-foil 7s ease-in-out infinite;
+        }
+
+        @keyframes ny-foil {
+            0%, 12% { background-position: 100% 0; }
+            70%, 100% { background-position: 0 0; }
+        }
+
+        /* bridge deck under every heading: draws itself, lights up, carries traffic */
+        .newyear .ny-truss {
+            position: relative;
+            height: 18px;
+            margin-bottom: 24px;
+            opacity: 1;
+            transform: none;
+        }
+
+        /* clipped on an inner layer, so the outer one can still be observed */
+        .ny-truss span {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            background: var(--truss) 0 0 / 44px 18px repeat-x;
+            -webkit-mask-image: linear-gradient(90deg, #000 60%, transparent);
+            mask-image: linear-gradient(90deg, #000 60%, transparent);
+            clip-path: inset(0 100% 0 0);
+            transition: clip-path 1.7s var(--ease);
+        }
+
+        .ny-truss.in span {
+            clip-path: inset(0);
+        }
+
+        .ny-truss span::before,
+        .ny-truss span::after {
+            content: "";
+            position: absolute;
+            inset: -1px 0 auto;
+            height: 8px;
+            background: radial-gradient(circle, #FFF6DC 0 1.5px, rgba(255, 196, 100, .55) 2.4px, transparent 4px) -22px 0 / 88px 8px;
+            animation: ny-bulb 1.8s ease-in-out infinite;
+        }
+
+        .ny-truss span::after {
+            background-position: 22px 0;
+            animation-delay: -.9s;
+        }
+
+        @keyframes ny-bulb {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .15; }
+        }
+
+        .ny-truss i {
+            position: absolute;
+            inset: 0;
+            animation: ny-drive 9s linear infinite;
+        }
+
+        .ny-truss i::before {
+            content: "";
+            position: absolute;
+            left: -40px;
+            bottom: 2px;
+            width: 34px;
+            height: 3px;
+            border-radius: 3px;
+            background: linear-gradient(90deg, transparent, #FFF6DC);
+        }
+
+        .ny-truss i+i {
+            animation: ny-drive 13s linear -5s infinite reverse;
+        }
+
+        .ny-truss i+i::before {
+            background: linear-gradient(270deg, transparent, #FF4F4A);
+        }
+
+        @keyframes ny-drive {
+            to { transform: translateX(calc(100% + 40px)); }
+        }
+
+        /* ---------- Cards ---------- */
+        .newyear .glass:not(.hud) {
+            background-color: var(--card);
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07), 0 18px 40px -26px rgba(0, 0, 0, .8);
+        }
+
+        .newyear .rv:not(.ny-truss):not(.in) {
+            transform: translateY(34px) scale(.96);
+        }
+
+        .ny-card {
+            position: relative;
+        }
+
+        .ny-beam {
+            position: absolute;
+            inset: 0;
+            z-index: 3;
+            border-radius: inherit;
+            pointer-events: none;
+        }
+
+        /* a light that travels around the card's edge */
+        .ny-beam::before {
+            content: "";
+            position: absolute;
+            inset: -1px;
+            border-radius: inherit;
+            padding: 1.5px;
+            background: conic-gradient(from var(--ny-turn), transparent 0 68%, rgba(255, 122, 94, .9) 82%, #FFF3D2 91%, transparent 95%);
+            -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+            -webkit-mask-composite: xor;
+            mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+            opacity: 0;
+            transition: opacity .4s;
+            animation: ny-turn 3.6s linear infinite paused;
+        }
+
+        /* soft light under the pointer */
+        .ny-beam::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 0%), rgba(255, 217, 138, .15), transparent 70%);
+            opacity: 0;
+            transition: opacity .4s;
+        }
+
+        .ny-card:hover>.ny-beam::before,
+        .ny-lit>.ny-beam::before {
+            opacity: 1;
+            animation-play-state: running;
+        }
+
+        .ny-card:hover>.ny-beam::after {
+            opacity: 1;
+        }
+
+        @keyframes ny-turn {
+            to { --ny-turn: 360deg; }
+        }
+
+        .newyear .btn-neon {
+            overflow: hidden;
+        }
+
+        .newyear .btn-neon::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(105deg, transparent 42%, rgba(255, 255, 255, .34) 50%, transparent 58%);
+            transform: translateX(-100%);
+            animation: ny-sweep 4.6s ease-in-out infinite;
+        }
+
+        @keyframes ny-sweep {
+            0%, 62% { transform: translateX(-100%); }
+            92%, 100% { transform: translateX(100%); }
+        }
+
+        .newyear .tag {
+            padding: 4px 10px;
+            font-size: 12px;
+            color: #FFE9C4;
+            background: rgba(255, 217, 138, .09);
+            border-color: rgba(255, 217, 138, .22);
+        }
+
+        /* little firework behind an icon */
+        .newyear .sv-ic::after,
+        .newyear .why-item i::after,
+        .newyear .edu-ic::after {
+            content: "";
+            position: absolute;
+            inset: -45%;
+            background: var(--burst) center / contain no-repeat;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .newyear .why-item i,
+        .newyear .edu-ic {
+            position: relative;
+        }
+
+        .newyear .in .sv-ic::after,
+        .newyear .in .why-item i::after,
+        .newyear .in .edu-ic::after {
+            animation: ny-pop 1.1s var(--ease) .5s 1;
+        }
+
+        .newyear .sv:hover .sv-ic::after,
+        .newyear .why-item:hover i::after,
+        .newyear .edu:hover .edu-ic::after {
+            animation: ny-pop2 .9s var(--ease) 1;
+        }
+
+        @keyframes ny-pop {
+            0% { opacity: 0; transform: scale(.3) rotate(-14deg); }
+            35% { opacity: 1; }
+            100% { opacity: 0; transform: scale(1.25) rotate(8deg); }
+        }
+
+        @keyframes ny-pop2 {
+            0% { opacity: 0; transform: scale(.3) rotate(-14deg); }
+            35% { opacity: 1; }
+            100% { opacity: 0; transform: scale(1.25) rotate(8deg); }
+        }
+
+        /* ---------- Marquee ---------- */
+        .newyear .band {
+            margin-top: 10px;
+            padding: 12px 0;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            background: linear-gradient(90deg, #2E0B18, #4A1022 50%, #2E0B18);
+            box-shadow: none;
+        }
+
+        .newyear .band.b2 {
+            margin-top: -10px;
+            background: linear-gradient(90deg, #E5383B, #C8173A 50%, #9E0F35);
+            border-color: transparent;
+        }
+
+        .newyear .mq-set {
+            gap: 34px;
+            padding-right: 34px;
+        }
+
+        .newyear .band .mq-set span:not(.std-only) {
+            font-size: 18px;
+        }
+
+        .newyear .band.b2 .mq-set span,
+        .newyear .band.b2 .mq-set .star {
+            color: #FFF0DC;
+            text-shadow: none;
+        }
+
+        /* ---------- About ---------- */
+        .newyear .bento {
+            gap: 12px;
+            grid-auto-rows: auto;
+        }
+
+        .newyear .tile {
+            border-radius: 24px;
+        }
+
+        .newyear .tile:not(.t-photo) {
+            padding: 22px;
+        }
+
+        .newyear .t-intro h2 {
+            font-size: clamp(21px, 2.1vw, 29px);
+        }
+
+        .newyear .t-intro p {
+            font-size: 15.5px;
+        }
+
+        .newyear .t-stat,
+        .newyear .t-map {
+            min-height: 150px;
+            gap: 14px;
+        }
+
+        .newyear .t-stat b {
+            font-size: clamp(36px, 3.6vw, 52px);
+        }
+
+        .newyear .t-feat {
+            grid-column: 1 / -1;
+        }
+
+        .newyear .t-feat .t-label {
+            margin-bottom: 12px;
+        }
+
+        .newyear .t-feat ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px 22px;
+        }
+
+        .newyear .t-feat li {
+            font-size: 14.5px;
+        }
+
+        /* ---------- Skills: every bar is a lit sparkler ---------- */
+        .newyear .skill-grid {
+            gap: 12px;
+        }
+
+        .newyear .sk-panel {
+            padding: 20px 22px 22px;
+            border-radius: 24px;
+        }
+
+        .newyear .sk-panel h3 {
+            font-size: 15.5px;
+            margin-bottom: 16px;
+        }
+
+        .newyear .sk {
+            margin-bottom: 13px;
+        }
+
+        .newyear .sk:last-child {
+            margin-bottom: 0;
+        }
+
+        .newyear .sk-top {
+            font-size: 14.5px;
+            margin-bottom: 7px;
+        }
+
+        .newyear .sk .bar {
+            height: 4px;
+            overflow: visible;
+        }
+
+        .newyear .sk .bar i {
+            position: relative;
+            box-shadow: none;
+            transition-duration: 2.4s;
+            background: linear-gradient(90deg, #A80E32, #FF4F4A 62%, #FFE3A6);
+        }
+
+        .newyear .sk .bar i::after {
+            content: "";
+            position: absolute;
+            right: -10px;
+            top: -8px;
+            width: 20px;
+            height: 20px;
+            background: var(--spark) center / contain no-repeat;
+            animation: ny-flicker .5s linear infinite;
+        }
+
+        .newyear .sk:nth-child(odd) .bar i::after {
+            animation-duration: .64s;
+            animation-direction: reverse;
+        }
+
+        /* ---------- Experience: four lamps along one deck ---------- */
+        .newyear .xp {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+            padding-top: 24px;
+            border: 0;
+        }
+
+        .newyear .xp::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 6px;
+            height: 2px;
+            border-radius: 2px;
+            background: linear-gradient(90deg, transparent, #FFF3D2, transparent) 0 0 / 180px 2px no-repeat, rgba(255, 201, 138, .32);
+            animation: ny-run 5s linear infinite;
+        }
+
+        @keyframes ny-run {
+            from { background-position: -180px 0, 0 0; }
+            to { background-position: calc(100% + 180px) 0, 0 0; }
+        }
+
+        .newyear .xp-row,
+        .newyear .xp-row:hover,
+        .newyear .xp-row:focus-within {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 18px 20px 20px;
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            background: var(--card);
+        }
+
+        .newyear .xp-row::before {
+            inset: -24px auto auto 20px;
+            width: 14px;
+            height: 14px;
+            z-index: 1;
+            border-radius: 50%;
+            opacity: 1;
+            background: #FFF3D2;
+            animation: ny-lamp 2.4s ease-in-out infinite;
+        }
+
+        .newyear .xp-row:nth-child(even)::before {
+            animation-delay: -1.2s;
+        }
+
+        @keyframes ny-lamp {
+            0%, 100% { box-shadow: 0 0 0 3px rgba(255, 201, 138, .3), 0 0 18px 5px rgba(255, 180, 90, .75); }
+            50% { box-shadow: 0 0 0 3px rgba(255, 201, 138, .2), 0 0 8px 1px rgba(255, 180, 90, .35); }
+        }
+
+        .newyear .xp-row::after,
+        .newyear .xp-row:hover::after,
+        .newyear .xp-row:focus-within::after {
+            left: 26px;
+            top: -11px;
+            bottom: auto;
+            width: 2px;
+            height: 11px;
+            background: rgba(255, 201, 138, .55);
+            box-shadow: none;
+        }
+
+        .newyear .xp-row h3 {
+            font-size: 17.5px;
+            line-height: 1.25;
+            letter-spacing: -0.02em;
+        }
+
+        .newyear .xp-tags,
+        .newyear .xp-row:hover .xp-tags,
+        .newyear .xp-row:focus-within .xp-tags {
+            max-height: none;
+            opacity: 1;
+            gap: 6px;
+            margin-top: 12px;
+        }
+
+        .newyear .xp-arrow {
+            display: none;
+        }
+
+        /* ---------- Work ---------- */
+        .newyear .pj {
+            border-radius: 26px;
+            padding: 12px;
+        }
+
+        .newyear .mock-body {
+            height: 190px;
+        }
+
+        .newyear .mock-icon {
+            width: 72px;
+            height: 72px;
+            right: 18px;
+            bottom: 18px;
+            font-size: 28px;
+            border-radius: 20px;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            background: rgba(56, 12, 26, .85);
+            animation: ny-float 4.5s ease-in-out infinite;
+        }
+
+        .newyear .pj:nth-of-type(even) .mock-icon {
+            animation-delay: -2.2s;
+        }
+
+        @keyframes ny-float {
+            50% { translate: 0 -9px; }
+        }
+
+        .newyear .pj-body {
+            padding: 16px 10px 8px;
+        }
+
+        .newyear .pj-body .pj-cat {
+            flex: none;
+            margin-bottom: 4px;
+            font-size: 13px;
+            color: var(--cyan);
+        }
+
+        .newyear .pj-body h3 {
+            font-size: 19px;
+            margin-bottom: 8px;
+        }
+
+        .newyear .pj-body p {
+            font-size: 14.5px;
+            margin-bottom: 14px;
+        }
+
+        .newyear .tags {
+            gap: 6px;
+        }
+
+        /* phones and tablets: swipe through the projects instead of a tall stack */
+        .newyear .hs:not(.pinned) .hs-track {
+            grid-template-columns: none;
+            grid-auto-flow: column;
+            grid-auto-columns: min(82vw, 380px);
+            gap: 0 12px;
+            overflow-x: auto;
+            scroll-snap-type: x proximity;
+            scroll-padding: 0 20px;
+            scrollbar-width: none;
+            padding-bottom: 6px;
+        }
+
+        .newyear .hs:not(.pinned) .hs-track::-webkit-scrollbar {
+            display: none;
+        }
+
+        .newyear .hs:not(.pinned) .hs-head {
+            position: sticky;
+            left: 0;
+            grid-row: 1;
+            grid-column: 1 / span 5;
+            justify-self: start;
+            width: calc(100vw - 40px);
+            max-width: 700px;
+        }
+
+        .newyear .hs:not(.pinned) .hs-head .sec-note {
+            margin-top: 8px;
+        }
+
+        .newyear .hs:not(.pinned) .pj {
+            grid-row: 2;
+            scroll-snap-align: start;
+        }
+
+        /* keep the next card visible at the edge, so it is clear you can swipe */
+        .newyear .hs:not(.pinned) .pj.rv:not(.in) {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* the drawings in the project cards move */
+        .newyear .mock-chart path[stroke-dasharray] {
+            animation: ny-dash 1s linear infinite;
+        }
+
+        @keyframes ny-dash {
+            to { stroke-dashoffset: -12; }
+        }
+
+        .newyear .mock-chart path[stroke-width="2.5"] {
+            stroke-dasharray: 560;
+            animation: ny-draw 5s var(--ease) infinite;
+        }
+
+        @keyframes ny-draw {
+            0% { stroke-dashoffset: 560; }
+            55%, 90% { stroke-dashoffset: 0; opacity: 1; }
+            100% { stroke-dashoffset: 0; opacity: 0; }
+        }
+
+        .newyear .mock-chart rect {
+            transform-box: fill-box;
+            transform-origin: 50% 100%;
+            animation: ny-grow 2.6s ease-in-out infinite alternate;
+        }
+
+        .newyear .mock-chart rect:nth-child(2n) {
+            animation-delay: -1.3s;
+        }
+
+        .newyear .mock-chart rect:nth-child(3n) {
+            animation-delay: -2s;
+        }
+
+        @keyframes ny-grow {
+            from { transform: scaleY(.72); }
+            to { transform: scaleY(1.06); }
+        }
+
+        /* ---------- Services: compact grid ---------- */
+        .newyear .stack {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            padding: 0;
+        }
+
+        .newyear .sv {
+            position: relative;
+            top: auto;
+            grid-template-columns: auto minmax(0, 1fr);
+            gap: 4px 16px;
+            align-items: start;
+            min-height: 0;
+            padding: 20px;
+            border-radius: 24px;
+            background: var(--card);
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07);
+            transition: opacity 1s var(--ease), transform .8s var(--ease);
+        }
+
+        .newyear .sv::before {
+            width: 240px;
+            height: 240px;
+            right: -90px;
+            top: -120px;
+        }
+
+        .newyear .sv-ic {
+            width: 54px;
+            height: 54px;
+            font-size: 22px;
+            border-radius: 17px;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3);
+        }
+
+        .newyear .sv:hover .sv-ic i {
+            animation: ny-ring .7s ease-in-out 1;
+        }
+
+        @keyframes ny-ring {
+            20% { transform: rotate(-16deg) scale(1.12); }
+            50% { transform: rotate(13deg) scale(1.12); }
+            80% { transform: rotate(-6deg); }
+        }
+
+        .newyear .sv h3 {
+            font-size: 18px;
+            letter-spacing: -0.02em;
+            margin-bottom: 6px;
+        }
+
+        .newyear .sv p {
+            font-size: 14.5px;
+            line-height: 1.55;
+        }
+
+        .newyear .sv .btn {
+            grid-column: 2;
+            justify-self: start;
+            height: 44px;
+            margin: -2px 0 -12px;
+            padding: 0;
+            border: 0;
+            background: none;
+            color: var(--cyan);
+            font-size: 14px;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+        }
+
+        .newyear .sv .btn::after {
+            content: "\2192";
+            transition: transform .3s var(--ease);
+        }
+
+        .newyear .sv .btn:hover {
+            box-shadow: none;
+        }
+
+        .newyear .sv:hover .btn::after {
+            transform: translateX(5px);
+        }
+
+        /* ---------- Why me + education ---------- */
+        .newyear .why-wrap {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 12px;
+        }
+
+        .newyear .why-list {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 12px;
+            padding: 0;
+            border: 0;
+            border-radius: 0;
+            box-shadow: none;
+        }
+
+        .newyear .glass.why-list:not(.hud) {
+            background: none;
+            box-shadow: none;
+        }
+
+        .newyear .why-item {
+            flex-direction: column;
+            gap: 14px;
+            padding: 18px;
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            background: var(--card);
+        }
+
+        .newyear .why-item i {
+            box-shadow: none;
+        }
+
+        .newyear .why-item h3 {
+            font-size: 15px;
+        }
+
+        .newyear .why-item p {
+            font-size: 14.5px;
+            line-height: 1.5;
+        }
+
+        .newyear .edu-col {
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .newyear .edu {
+            flex-direction: row;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 18px;
+            padding: 20px;
+            border-radius: 24px;
+        }
+
+        .newyear .edu-ic {
+            flex-shrink: 0;
+            box-shadow: none;
+        }
+
+        .newyear .edu h3 {
+            font-size: 18px;
+        }
+
+        .newyear .edu .tag {
+            margin-top: 10px;
+        }
+
+        /* ---------- Testimonials ---------- */
+        .newyear .tq {
+            padding: 4px 0;
+        }
+
+        .newyear .tq .mq-set {
+            gap: 12px;
+            padding-right: 12px;
+        }
+
+        .newyear .q {
+            width: 350px;
+            padding: 22px;
+            border-radius: 24px;
+        }
+
+        .newyear .q .stars {
+            margin-bottom: 12px;
+        }
+
+        .newyear .q .stars i {
+            font-size: 14px;
+        }
+
+        .newyear .q .av {
+            flex: 0 0 42px;
+            height: 42px;
+            justify-content: center;
+            font-size: 13px;
+        }
+
+        .newyear .q figcaption div span {
+            font-family: var(--ff-b);
+        }
+
+        .newyear .q blockquote {
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+
+        /* ---------- Contact ---------- */
+        .newyear .ct-big {
+            font-size: clamp(34px, 6.6vw, 90px);
+            margin-bottom: 26px;
+        }
+
+        .newyear .ct-grid,
+        .newyear .ct-side,
+        .newyear .ct-rows {
+            gap: 12px;
+        }
+
+        .newyear .ct-mail,
+        .newyear .form {
+            padding: 24px;
+            border-radius: 24px;
+        }
+
+        .newyear .form h3 {
+            font-size: 18px;
+            margin-bottom: 16px;
+        }
+
+        .newyear .f2 {
+            gap: 12px;
+        }
+
+        .newyear .fg {
+            margin-bottom: 12px;
+        }
+
+        .newyear textarea.fi {
+            min-height: 104px;
+        }
+
+        /* ---------- Footer: drones over the river ---------- */
+        .newyear footer {
+            --river: 66px;
+            padding: 0;
+        }
+
+        .newyear .ft-word {
+            position: relative;
+            height: clamp(100px, 13vw, 176px);
+            margin: 0 0 clamp(120px, 14vw, 180px);
+            font-size: 0;
+            background: none;
+        }
+
+        .ft-word canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .newyear .ft-bar {
+            min-height: var(--river);
+            padding: 0 0 0 0;
+            border: 0;
+            color: #EBCFD0;
+        }
+
+        @media (max-width: 1100px) {
+
+            .newyear .xp,
+            .newyear .stack,
+            .newyear .why-list {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .newyear .xp {
+                row-gap: 34px;
+            }
+
+            .newyear .why-item {
+                flex-direction: row;
+            }
+
+            .newyear .why-item:last-child {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 900px) {
+
+            .newyear .section,
+            .newyear .hs:not(.pinned) .hs-sticky {
+                padding: 54px 0;
+            }
+
+            .newyear footer {
+                --river: 58px;
+                padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+            }
+
+            .newyear .ft-bar {
+                align-content: center;
+                gap: 6px 20px;
+                padding-left: 54px; /* room for the music button */
+            }
+
+            .newyear .ft-bar nav {
+                gap: 18px;
+            }
+
+            .newyear .dock.glass:not(.hud) {
+                background-color: #2A0A17;
+            }
+        }
+
+        @media (max-width: 640px) {
+
+            .newyear .xp,
+            .newyear .stack,
+            .newyear .why-list,
+            .newyear .edu-col {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            /* one column: the deck stands up as a vertical line of lamps */
+            .newyear .xp {
+                padding: 0 0 0 26px;
+                row-gap: 12px;
+            }
+
+            .newyear .xp::before {
+                left: 6px;
+                right: auto;
+                top: 10px;
+                bottom: 10px;
+                width: 2px;
+                height: auto;
+                background: rgba(255, 201, 138, .32);
+                animation: none;
+            }
+
+            .newyear .xp-row::before {
+                inset: 22px auto auto -27px;
+            }
+
+            .newyear .xp-row::after,
+            .newyear .xp-row:hover::after,
+            .newyear .xp-row:focus-within::after {
+                left: -13px;
+                top: 28px;
+                width: 12px;
+                height: 2px;
+            }
+
+            .newyear .t-feat ul {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 10px 12px;
+            }
+
+            .newyear .t-feat li {
+                font-size: 13.5px;
+                align-items: flex-start;
+            }
+
+            .newyear .t-photo {
+                aspect-ratio: 4 / 3.4;
+            }
+
+            .newyear .t-stat {
+                min-height: 124px;
+            }
+
+            .newyear .mock-body {
+                height: 170px;
+            }
+
+            .newyear .q {
+                width: 80vw;
+            }
+
+            .newyear .ct-mail {
+                padding: 18px 20px;
+            }
+
+            .newyear .form {
+                padding: 18px;
+            }
+
+            .newyear .ct-rows {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .newyear .ct-row {
+                padding: 16px;
+            }
+
+            .newyear .ct-row span {
+                font-size: 14px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .ny-truss span {
+                clip-path: none;
+            }
+
+            .newyear .ny-truss i,
+            .newyear .btn-neon::after,
+            .newyear .ny-beam::before {
+                display: none;
+            }
+        }
+
+        /* =====================================================================
+       NEW YEAR, MOBILE — denser layout, one-line name, icon dock
+    ===================================================================== */
+        @media (max-width: 900px) {
+
+            /* top row: logo left, music right */
+            .newyear #nav {
+                top: 12px;
+            }
+
+            .newyear .logo {
+                gap: 9px;
+                font-size: 15px;
+            }
+
+            .newyear .logo-mark {
+                width: 38px;
+                height: 38px;
+                border-radius: 12px;
+                font-size: 13px;
+            }
+
+            .newyear #nav::before {
+                inset: -12px 0 auto;
+                height: 78px;
+            }
+
+            .newyear .music-btn {
+                top: 11px;
+                right: 16px;
+                bottom: auto;
+                left: auto;
+                width: 40px;
+                height: 40px;
+                z-index: 1001;
+            }
+
+            .newyear .ft-bar {
+                padding-left: 0;
+            }
+
+            /* dock: icons only, the current page opens into a labelled pill */
+            .newyear .dock {
+                gap: 2px;
+                padding: 6px;
+                border-radius: 100px;
+                bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+                box-shadow: 0 14px 34px -10px rgba(0, 0, 0, .8), 0 0 0 1px rgba(255, 110, 100, .16);
+            }
+
+            .newyear .dock a {
+                flex-direction: row;
+                gap: 0;
+                min-width: 48px;
+                height: 44px;
+                justify-content: center;
+                padding: 0 14px;
+                border-radius: 100px;
+                font-size: 16px;
+            }
+
+            .newyear .dock a span {
+                max-width: 0;
+                overflow: hidden;
+                opacity: 0;
+                font-size: 13px;
+                white-space: nowrap;
+                transition: max-width .45s var(--ease), opacity .3s, margin .45s var(--ease);
+            }
+
+            .newyear .dock a.active span {
+                max-width: 76px;
+                margin-left: 8px;
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 640px) {
+            :root.newyear {
+                scroll-padding-top: 24px;
+            }
+
+            .newyear .wrap,
+            .newyear .hs-track {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+
+            .newyear .section,
+            .newyear .hs:not(.pinned) .hs-sticky {
+                padding: 38px 0;
+            }
+
+            .newyear .sec-top {
+                gap: 4px;
+                margin-bottom: 12px;
+            }
+
+            .newyear .sec-title {
+                font-size: clamp(25px, 7.4vw, 32px);
+            }
+
+            .newyear .sec-note {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .newyear .ny-truss {
+                margin-bottom: 14px;
+            }
+
+            /* ---------- Home ---------- */
+            .newyear #hero {
+                --water: 84px;
+                min-height: 0;
+                gap: 14px;
+                padding: 64px 0 calc(var(--water) + 56px);
+            }
+
+            .newyear .hero-meta {
+                gap: 2px 14px;
+            }
+
+            .newyear .hero-meta p {
+                font-size: clamp(11.5px, 3.3vw, 14px);
+                white-space: nowrap;
+            }
+
+            .newyear .avail.glass:not(.hud) {
+                height: 24px;
+                padding: 0 0 0 2px;
+                border: 0;
+                background: none;
+                box-shadow: none;
+                font-size: 12.5px;
+            }
+
+            .newyear .hero-mid {
+                gap: 8px;
+            }
+
+            .ny-stage {
+                height: 25vw;
+            }
+
+            .newyear .hero-name {
+                display: flex;
+                gap: .24em;
+                font-size: clamp(38px, 12.7vw, 76px);
+                letter-spacing: -0.03em;
+                line-height: 1.05;
+            }
+
+            .newyear .hero-foot {
+                gap: 16px;
+            }
+
+            .newyear .hero-desc {
+                font-size: 15.5px;
+                line-height: 1.55;
+            }
+
+            .newyear .hero-cta {
+                gap: 8px;
+                margin-top: 14px;
+            }
+
+            .newyear .hero-cta .btn {
+                height: 48px;
+                padding: 0 12px;
+                font-size: 14.5px;
+            }
+
+            .ny-count {
+                padding: 10px;
+                border-radius: 20px;
+            }
+
+            .ny-top {
+                margin-bottom: 8px;
+            }
+
+            .ny-fire {
+                height: 40px;
+                font-size: 12.5px;
+            }
+
+            .ny-clock {
+                gap: 6px;
+            }
+
+            .ny-clock div {
+                display: flex;
+                align-items: baseline;
+                justify-content: center;
+                gap: 6px;
+                padding: 9px 4px;
+                border-radius: 13px;
+            }
+
+            .ny-clock b {
+                font-size: 22px;
+            }
+
+            .ny-clock small {
+                font-size: 0;
+            }
+
+            .ny-clock small::first-letter {
+                font-size: 12px;
+                text-transform: lowercase;
+            }
+
+            .ny-year p {
+                font-size: 14px;
+                margin-bottom: 8px;
+            }
+
+            /* after midnight the greeting stays on one line, so the card keeps its height */
+            .ny-count:has(.ny-year:not([hidden])) .ny-label {
+                white-space: nowrap;
+            }
+
+            .ny-count:has(.ny-year:not([hidden])) .ny-fire span span,
+            .ny-year p>span:not(#nyTotal) {
+                display: none;
+            }
+
+            .ny-year a {
+                float: right;
+            }
+
+            .newyear .hud {
+                left: 16px;
+                right: 16px;
+                bottom: calc(-56px - var(--water) + 14px);
+            }
+
+            .newyear .hud b {
+                font-size: 19px;
+            }
+
+            .newyear .hud small {
+                font-size: 11.5px;
+            }
+
+            /* ---------- Marquee ---------- */
+            .newyear .band {
+                padding: 9px 0;
+            }
+
+            .newyear .band .mq-set span:not(.std-only) {
+                font-size: 14.5px;
+            }
+
+            .newyear .band .mq-set i {
+                font-size: 17px;
+            }
+
+            .newyear .mq-set {
+                gap: 22px;
+                padding-right: 22px;
+            }
+
+            /* ---------- About: photo beside the numbers ---------- */
+            .newyear .bento {
+                gap: 8px;
+            }
+
+            .newyear .tile {
+                border-radius: 20px;
+            }
+
+            .newyear .tile:not(.t-photo) {
+                padding: 16px;
+            }
+
+            .newyear .t-photo {
+                grid-column: 1;
+                grid-row: 1 / span 2;
+                aspect-ratio: auto;
+                min-height: 212px;
+                order: -2;
+            }
+
+            .newyear .t-photo img {
+                position: absolute;
+                inset: 0;
+            }
+
+            .newyear .t-photo figcaption {
+                left: 14px;
+                right: 10px;
+                bottom: 12px;
+            }
+
+            .newyear .t-photo figcaption b {
+                font-size: 15px;
+            }
+
+            .newyear .t-photo figcaption span {
+                display: block;
+                font-size: 11.5px;
+                line-height: 1.35;
+            }
+
+            .newyear .t-stat {
+                order: -1;
+                min-height: 0;
+                gap: 8px;
+            }
+
+            .newyear .t-stat i {
+                font-size: 15px;
+            }
+
+            .newyear .t-stat b {
+                font-size: 32px;
+            }
+
+            .newyear .t-stat small {
+                font-size: 12.5px;
+            }
+
+            .newyear .t-intro {
+                gap: 10px;
+            }
+
+            .newyear .t-intro h2 {
+                font-size: 18.5px;
+                line-height: 1.28;
+            }
+
+            .newyear .t-intro p {
+                font-size: 14px;
+                line-height: 1.55;
+            }
+
+            .newyear .t-map {
+                min-height: 0;
+            }
+
+            .newyear .t-map b {
+                font-size: 16px;
+            }
+
+            .newyear .t-map span:not(.pin) {
+                font-size: 12.5px;
+            }
+
+            .newyear .t-map .pin {
+                right: 13%;
+                width: 10px;
+                height: 10px;
+            }
+
+            .newyear .t-feat .t-label {
+                margin-bottom: 8px;
+            }
+
+            .newyear .t-feat ul {
+                gap: 8px 10px;
+            }
+
+            .newyear .t-feat li {
+                align-items: center;
+                gap: 7px;
+                font-size: 12.5px;
+                line-height: 1.3;
+            }
+
+            /* ---------- Skills: 2 x 2 ---------- */
+            .newyear .skill-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 8px;
+            }
+
+            .newyear .sk-panel {
+                padding: 14px 14px 16px;
+                border-radius: 20px;
+            }
+
+            .newyear .sk-panel h3 {
+                margin-bottom: 11px;
+                font-size: clamp(11px, 3.15vw, 12.5px);
+                letter-spacing: -0.03em;
+                white-space: nowrap;
+            }
+
+            .newyear .sk-panel h3::before {
+                display: none;
+            }
+
+            .newyear .sk {
+                margin-bottom: 10px;
+            }
+
+            .newyear .sk-top {
+                margin-bottom: 5px;
+                font-size: 12.5px;
+            }
+
+            .newyear .sk-top span {
+                gap: 6px;
+            }
+
+            .newyear .sk-top i {
+                width: 15px;
+                font-size: 13px;
+            }
+
+            .newyear .sk-top small {
+                font-size: 11.5px;
+            }
+
+            .newyear .sk .bar {
+                height: 3px;
+            }
+
+            .newyear .sk .bar i::after {
+                right: -8px;
+                top: -6.5px;
+                width: 16px;
+                height: 16px;
+            }
+
+            /* ---------- Experience ---------- */
+            .newyear .xp {
+                padding-left: 22px;
+                row-gap: 8px;
+            }
+
+            .newyear .xp-row,
+            .newyear .xp-row:hover,
+            .newyear .xp-row:focus-within {
+                gap: 5px;
+                padding: 13px 15px 14px;
+                border-radius: 18px;
+            }
+
+            .newyear .xp-row::before {
+                inset: 17px auto auto -22px;
+                width: 12px;
+                height: 12px;
+            }
+
+            .newyear .xp-row::after,
+            .newyear .xp-row:hover::after,
+            .newyear .xp-row:focus-within::after {
+                left: -10px;
+                top: 22px;
+                width: 9px;
+            }
+
+            .newyear .xp-date {
+                display: flex;
+                justify-content: space-between;
+                align-self: stretch;
+                font-size: 12.5px;
+            }
+
+            .newyear .xp-date span {
+                font-size: 12px;
+            }
+
+            .newyear .xp-row h3 {
+                font-size: 15px;
+            }
+
+            .newyear .xp-co {
+                margin-top: 1px;
+                font-size: 13.5px;
+            }
+
+            .newyear .xp-tags,
+            .newyear .xp-row:hover .xp-tags,
+            .newyear .xp-row:focus-within .xp-tags {
+                gap: 5px;
+                margin-top: 8px;
+            }
+
+            .newyear .tag {
+                padding: 2px 8px;
+                font-size: 11.5px;
+            }
+
+            /* ---------- Work ---------- */
+            .newyear .hs:not(.pinned) .hs-track {
+                grid-auto-columns: min(74vw, 320px);
+                gap: 0 8px;
+                scroll-padding: 0 16px;
+            }
+
+            .newyear .hs:not(.pinned) .hs-head {
+                width: calc(100vw - 32px);
+                padding-bottom: 14px;
+            }
+
+            .newyear .hs:not(.pinned) .hs-head .sec-note {
+                margin-top: 4px;
+            }
+
+            .newyear .pj {
+                padding: 8px;
+                border-radius: 22px;
+            }
+
+            .newyear .mock {
+                border-radius: 16px;
+            }
+
+            .newyear .mock-bar {
+                padding: 8px 12px;
+            }
+
+            .newyear .mock-bar span {
+                height: 12px;
+            }
+
+            .newyear .mock-body {
+                height: 132px;
+            }
+
+            .newyear .mock-ui {
+                top: 16px;
+                left: 16px;
+            }
+
+            .newyear .mock-ui .l {
+                height: 7px;
+                margin-bottom: 7px;
+            }
+
+            .newyear .mock-ui .l.s {
+                height: 6px;
+            }
+
+            .newyear .mock-ui .pill {
+                margin-top: 10px;
+                width: 62px;
+                height: 19px;
+            }
+
+            .newyear .mock-chart {
+                height: 74px;
+            }
+
+            .newyear .mock-icon {
+                width: 54px;
+                height: 54px;
+                right: 12px;
+                bottom: 12px;
+                font-size: 21px;
+                border-radius: 16px;
+            }
+
+            .newyear .pj-body {
+                padding: 12px 8px 7px;
+            }
+
+            .newyear .pj-body .pj-cat {
+                margin-bottom: 2px;
+                font-size: 12px;
+            }
+
+            .newyear .pj-body h3 {
+                margin-bottom: 5px;
+                font-size: 16px;
+            }
+
+            .newyear .pj-body p {
+                margin-bottom: 10px;
+                font-size: 13.5px;
+                line-height: 1.5;
+            }
+
+            /* ---------- Services: 2 columns, the whole card is the link ---------- */
+            .newyear .stack {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 8px;
+            }
+
+            .newyear .sv {
+                grid-template-columns: minmax(0, 1fr);
+                align-content: start;
+                gap: 10px;
+                padding: 14px;
+                border-radius: 20px;
+            }
+
+            .newyear .sv::before {
+                width: 170px;
+                height: 170px;
+                right: -70px;
+                top: -80px;
+            }
+
+            .newyear .sv-ic {
+                width: 40px;
+                height: 40px;
+                font-size: 17px;
+                border-radius: 13px;
+            }
+
+            .newyear .sv h3 {
+                margin-bottom: 4px;
+                font-size: 14px;
+                line-height: 1.25;
+            }
+
+            .newyear .sv p {
+                font-size: 13px;
+                line-height: 1.45;
+            }
+
+            .newyear .sv .btn {
+                position: absolute;
+                inset: 0;
+                z-index: 4;
+                grid-area: auto;
+                justify-self: stretch;
+                align-self: stretch;
+                height: auto;
+                margin: 0;
+                padding: 22px 18px;
+                border-radius: inherit;
+                align-items: flex-start;
+                justify-content: flex-end;
+                font-size: 0;
+            }
+
+            .newyear .sv .btn::after {
+                font-size: 17px;
+                line-height: 1.4;
+            }
+
+            /* ---------- Why me: one list ---------- */
+            .newyear .why-wrap,
+            .newyear .edu-col {
+                gap: 8px;
+            }
+
+            .newyear .glass.why-list:not(.hud) {
+                gap: 0;
+                padding: 2px 14px;
+                border: 1px solid var(--line);
+                border-radius: 20px;
+                background: var(--card);
+            }
+
+            .newyear .why-item {
+                align-items: center;
+                gap: 12px;
+                padding: 10px 0;
+                border: 0;
+                border-bottom: 1px solid var(--line);
+                border-radius: 0;
+                background: none;
+            }
+
+            .newyear .why-item:last-child {
+                border-bottom: 0;
+            }
+
+            .newyear .why-item>.ny-beam {
+                display: none;
+            }
+
+            .newyear .why-item i {
+                width: 36px;
+                height: 36px;
+                border-radius: 11px;
+                font-size: 14px;
+            }
+
+            .newyear .why-item h3 {
+                margin-bottom: 1px;
+                font-size: 13.5px;
+            }
+
+            .newyear .why-item p {
+                font-size: 13px;
+                line-height: 1.4;
+            }
+
+            .newyear .edu {
+                gap: 13px;
+                padding: 13px 14px;
+                border-radius: 20px;
+            }
+
+            .newyear .edu-ic {
+                width: 42px;
+                height: 42px;
+                font-size: 18px;
+                border-radius: 13px;
+            }
+
+            .newyear .edu h3 {
+                font-size: 14.5px;
+            }
+
+            .newyear .edu p {
+                margin-top: 1px;
+                font-size: 13px;
+            }
+
+            .newyear .edu .tag {
+                margin-top: 6px;
+            }
+
+            /* ---------- Testimonials ---------- */
+            .newyear .q {
+                width: 74vw;
+                padding: 16px;
+                border-radius: 20px;
+            }
+
+            .newyear .q .stars {
+                margin-bottom: 8px;
+            }
+
+            .newyear .q .stars i {
+                font-size: 12px;
+            }
+
+            .newyear .q blockquote {
+                margin-bottom: 12px;
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .newyear .q .av {
+                flex-basis: 36px;
+                height: 36px;
+                border-radius: 11px;
+                font-size: 12px;
+            }
+
+            .newyear .q strong {
+                font-size: 14px;
+            }
+
+            .newyear .tq .mq-set {
+                gap: 8px;
+                padding-right: 8px;
+            }
+
+            /* ---------- Contact ---------- */
+            .newyear .ct-big {
+                margin-bottom: 16px;
+                font-size: clamp(29px, 8.9vw, 44px);
+            }
+
+            .newyear .ct-grid,
+            .newyear .ct-side,
+            .newyear .ct-rows {
+                gap: 8px;
+            }
+
+            .newyear .ct-mail {
+                padding: 12px 14px 12px 16px;
+                border-radius: 20px;
+            }
+
+            .newyear .ct-mail small,
+            .newyear .ct-row small {
+                margin-bottom: 1px;
+                font-size: 12px;
+            }
+
+            .newyear .ct-row {
+                padding: 11px 14px;
+                border-radius: 18px;
+            }
+
+            .newyear .ct-row span {
+                font-size: 13.5px;
+            }
+
+            .newyear .ct-socials {
+                gap: 8px;
+            }
+
+            .newyear .soc {
+                flex: 1;
+                height: 46px;
+                border-radius: 16px;
+            }
+
+            .newyear .form {
+                padding: 14px;
+                border-radius: 20px;
+            }
+
+            .newyear .form h3 {
+                margin-bottom: 10px;
+                font-size: 15.5px;
+            }
+
+            .newyear .f2 {
+                grid-template-columns: 1fr 1fr;
+                gap: 8px;
+            }
+
+            .newyear .fg {
+                margin-bottom: 8px;
+            }
+
+            /* 16px keeps iPhones from zooming into the field */
+            .newyear .fi {
+                padding: 21px 13px 7px;
+                border-radius: 14px;
+                font-size: 16px;
+            }
+
+            .newyear .fl {
+                left: 13px;
+                top: 14px;
+                font-size: 14px;
+            }
+
+            .newyear .fi:focus~.fl,
+            .newyear .fi:not(:placeholder-shown)~.fl {
+                top: 5px;
+                font-size: 11px;
+            }
+
+            .newyear textarea.fi {
+                min-height: 86px;
+            }
+
+            .newyear .form .btn {
+                height: 48px;
+                margin-top: 0;
+            }
+
+            /* ---------- Footer ---------- */
+            .newyear footer {
+                padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+            }
+
+            .newyear .ft-word {
+                height: 25vw;
+                margin-bottom: 104px;
+            }
+
+            .newyear .ft-bar {
+                justify-content: center;
+                text-align: center;
+                gap: 4px 18px;
+                font-size: 13px;
+            }
+        }
+
+        /* ---------- Wine red in the places the base theme colours navy ---------- */
+        .newyear .mock {
+            background: #210812;
+        }
+
+        .newyear .mock-body {
+            background: radial-gradient(80% 90% at 80% 0%, var(--a), transparent 60%), radial-gradient(70% 80% at 0% 100%, var(--b), transparent 60%), #2B0B17;
+        }
+
+        .newyear .sv p {
+            color: var(--muted);
+        }
+
+        .newyear .q blockquote {
+            color: #F1DADA;
+        }
+
+        .newyear .t-photo::after {
+            background: linear-gradient(to top, rgba(24, 6, 15, .9), transparent 50%);
+        }
+
+        .newyear .t-map {
+            background-image: radial-gradient(rgba(255, 170, 160, .16) 1.2px, transparent 1.3px);
+        }
+
+        @media (max-width: 900px) {
+            .newyear .hero-desc,
+            .newyear .hero-meta {
+                text-shadow: 0 0 5px rgba(28, 7, 18, .9), 0 0 14px rgba(28, 7, 18, .8);
+            }
+        }
+
+        /* the tilted bands are a hair wider than the screen: cut that off so the page cannot slide sideways */
+        .newyear div:has(>.band) {
+            overflow-x: clip;
+        }
+
+        @media (hover: none) {
+            .newyear .on-hover {
+                display: none;
+            }
+        }
+
+        /* =====================================================================
+       NEW YEAR — opening scene and the compact desktop layout
+    ===================================================================== */
+        .newyear #loader {
+            background: #070206;
+        }
+
+        .newyear .ld-inner {
+            display: none;
+        }
+
+        .newyear {
+            scrollbar-gutter: stable; /* the page does not shift when the opening scene ends */
+        }
+
+        .newyear.ny-wait {
+            overflow: hidden;
+        }
+
+        #nyIntro {
+            position: fixed;
+            inset: 0;
+            z-index: 2001;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+
+        #nySkip {
+            position: fixed;
+            right: 32px;
+            bottom: 28px;
+            z-index: 2002;
+            height: 44px;
+            padding: 0 20px;
+            border: 1px solid rgba(255, 217, 138, .35);
+            border-radius: 100px;
+            background: rgba(28, 7, 16, .7);
+            color: #FFE7B4;
+            font: 600 14px var(--ff-b);
+            cursor: pointer;
+            animation: ny-skip .5s 1s both;
+        }
+
+        #nySkip:hover {
+            background: rgba(84, 18, 36, .9);
+        }
+
+        @keyframes ny-skip {
+            from { opacity: 0; transform: translateY(8px); }
+        }
+
+        .newyear .hs-track>.ny-truss {
+            display: none;
+        }
+
+        @media (max-width: 900px) {
+            #nySkip {
+                right: 16px;
+                bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+            }
+        }
+
+        /* ---------- Work: five panels in one row, the active one opens ---------- */
+        @media (min-width: 1024px) {
+            .newyear .hs:not(.pinned) .hs-sticky {
+                padding: 50px 0;
+            }
+
+            .newyear .hs:not(.pinned) .hs-track {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0 10px;
+                max-width: 1320px;
+                margin: 0 auto;
+                padding: 0 32px;
+                overflow: visible;
+            }
+
+            .newyear .hs:not(.pinned) .hs-head {
+                position: static;
+                flex: 0 0 100%;
+                width: auto;
+                max-width: none;
+                display: flex;
+                align-items: flex-end;
+                justify-content: space-between;
+                gap: 30px;
+                margin-bottom: 12px;
+                padding: 0;
+            }
+
+            .newyear .hs:not(.pinned) .hs-head .sec-note {
+                margin: 0;
+            }
+
+            .newyear .hs-track>.ny-truss {
+                display: block;
+                flex: 0 0 100%;
+                margin-bottom: 18px;
+            }
+
+            .newyear .hs:not(.pinned) .pj {
+                position: relative;
+                flex: 1 1 0;
+                min-width: 0;
+                height: 372px;
+                padding: 0;
+                overflow: hidden;
+                border-radius: 24px;
+                cursor: pointer;
+                transform: none !important;
+                transition: flex-grow .75s var(--ease), border-color .4s, opacity .8s var(--ease);
+            }
+
+            .newyear .hs:not(.pinned) .pj.open {
+                flex-grow: 3.5;
+                cursor: default;
+            }
+
+            .newyear .pj:focus-visible {
+                outline: 2px solid var(--cyan);
+                outline-offset: 3px;
+            }
+
+            .newyear .pj .mock {
+                position: absolute;
+                inset: 0;
+                border: 0;
+                border-radius: inherit;
+            }
+
+            .newyear .pj .mock-bar {
+                position: relative;
+                z-index: 1;
+                height: 34px;
+            }
+
+            .newyear .pj .mock-body {
+                position: absolute;
+                inset: 34px 0 0;
+                height: auto;
+            }
+
+            .newyear .pj .mock-body::after {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(to top, #1C0711 34%, rgba(28, 7, 17, .82) 52%, rgba(28, 7, 17, 0) 82%);
+            }
+
+            .newyear .pj .mock-ui {
+                left: 20px;
+                right: 20px;
+                top: 20px;
+                transition: opacity .4s;
+            }
+
+            .newyear .pj .mock-chart {
+                bottom: 148px;
+                height: 100px;
+            }
+
+            .newyear .pj .mock-icon {
+                z-index: 1;
+                top: 20px;
+                right: 20px;
+                bottom: auto;
+                width: 60px;
+                height: 60px;
+                font-size: 24px;
+                border-radius: 18px;
+            }
+
+            .newyear .pj:not(.open) .mock-ui {
+                opacity: 0;
+            }
+
+            .newyear .pj .pj-body {
+                position: absolute;
+                left: 0;
+                bottom: 0;
+                width: 100%;
+                padding: 0 20px 20px;
+            }
+
+            .newyear .pj .pj-body h3 {
+                margin: 0;
+                font-size: 16px;
+                line-height: 1.28;
+                overflow-wrap: break-word;
+            }
+
+            .newyear .pj .pj-body>p:not(.pj-cat),
+            .newyear .pj .pj-body .tags {
+                display: none;
+            }
+
+            .newyear .pj.open .pj-body {
+                width: 500px;
+                max-width: 100%;
+                animation: ny-panel .6s .18s var(--ease) both;
+            }
+
+            .newyear .pj.open .pj-body h3 {
+                margin-bottom: 6px;
+                font-size: 22px;
+            }
+
+            .newyear .pj.open .pj-body>p:not(.pj-cat) {
+                display: block;
+                margin-bottom: 12px;
+            }
+
+            .newyear .pj.open .pj-body .tags {
+                display: flex;
+            }
+
+            @keyframes ny-panel {
+                from { opacity: 0; transform: translateY(14px); }
+            }
+        }
+
+        /* ---------- Two topics per screen ---------- */
+        @media (min-width: 1100px) {
+            .newyear main {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            }
+
+            .newyear main>* {
+                grid-column: 1 / -1;
+                min-width: 0;
+            }
+
+            .newyear .section {
+                padding: 50px 0;
+            }
+
+            .newyear .sec-title {
+                font-size: clamp(30px, 3.3vw, 46px);
+            }
+
+            .newyear .sec-note {
+                max-width: 640px;
+            }
+
+            .newyear .ny-truss {
+                margin-bottom: 18px;
+            }
+
+            .newyear #skills,
+            .newyear #services {
+                grid-column: 1;
+            }
+
+            .newyear #experience,
+            .newyear #why {
+                grid-column: 2;
+            }
+
+            .newyear :is(#skills, #services, #experience, #why) {
+                display: flex;
+            }
+
+            .newyear :is(#skills, #services, #experience, #why)>.wrap {
+                display: flex;
+                flex-direction: column;
+                max-width: 660px;
+                margin: 0;
+                padding: 0 32px 0 12px;
+            }
+
+            .newyear :is(#skills, #services)>.wrap {
+                margin-left: auto;
+                padding: 0 12px 0 32px;
+            }
+
+            .newyear :is(#skills, #services, #experience, #why) .sec-top {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+                margin-bottom: 12px;
+            }
+
+            .newyear :is(#skills, #services, #experience, #why) .sec-title {
+                font-size: clamp(27px, 2.75vw, 40px);
+                white-space: nowrap;
+            }
+
+            .newyear :is(#skills, #services, #experience, #why) .sec-note {
+                max-width: none;
+                font-size: 15px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                max-width: 100%;
+            }
+
+            /* skills */
+            .newyear .skill-grid {
+                flex: 1;
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+            }
+
+            .newyear .sk-panel {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                padding: 17px 18px 18px;
+                border-radius: 22px;
+            }
+
+            .newyear .sk-panel h3 {
+                margin-bottom: 13px;
+                font-size: 14.5px;
+            }
+
+            .newyear .sk {
+                margin-bottom: 11px;
+            }
+
+            .newyear .sk-top {
+                margin-bottom: 6px;
+                font-size: 14px;
+            }
+
+            /* experience: a vertical line of lamps */
+            .newyear .xp {
+                flex: 1;
+                grid-template-columns: minmax(0, 1fr);
+                align-content: stretch;
+                gap: 10px;
+                padding: 0 0 0 26px;
+            }
+
+            .newyear .xp::before {
+                left: 6px;
+                right: auto;
+                top: 12px;
+                bottom: 12px;
+                width: 2px;
+                height: auto;
+                background: linear-gradient(180deg, transparent, #FFF3D2, transparent) 0 0 / 2px 120px no-repeat, rgba(255, 201, 138, .32);
+                animation-name: ny-fall;
+            }
+
+            @keyframes ny-fall {
+                from { background-position: 0 -120px, 0 0; }
+                to { background-position: 0 calc(100% + 120px), 0 0; }
+            }
+
+            .newyear .xp-row,
+            .newyear .xp-row:hover,
+            .newyear .xp-row:focus-within {
+                display: grid;
+                grid-template-columns: 138px minmax(0, 1fr);
+                align-items: center;
+                gap: 0 16px;
+                padding: 11px 18px;
+                border-radius: 20px;
+            }
+
+            .newyear .xp-row::before {
+                inset: calc(50% - 7px) auto auto -27px;
+            }
+
+            .newyear .xp-row::after,
+            .newyear .xp-row:hover::after,
+            .newyear .xp-row:focus-within::after {
+                left: -13px;
+                top: calc(50% - 1px);
+                width: 12px;
+                height: 2px;
+            }
+
+            .newyear .xp-date {
+                font-size: 13px;
+                line-height: 1.45;
+            }
+
+            .newyear .xp-row h3 {
+                display: inline;
+                font-size: 15.5px;
+            }
+
+            .newyear .xp-co {
+                margin-top: 1px;
+                font-size: 14px;
+            }
+
+            .newyear .xp-tags,
+            .newyear .xp-row:hover .xp-tags,
+            .newyear .xp-row:focus-within .xp-tags {
+                gap: 5px;
+                margin-top: 7px;
+            }
+
+            .newyear .xp-tags .tag {
+                padding: 2px 9px;
+                font-size: 11.5px;
+            }
+
+            /* services: the whole card is the link */
+            .newyear .stack {
+                flex: 1;
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+            }
+
+            .newyear .sv {
+                grid-template-columns: auto minmax(0, 1fr);
+                gap: 0 14px;
+                padding: 16px;
+                border-radius: 22px;
+            }
+
+            .newyear .sv-ic {
+                width: 42px;
+                height: 42px;
+                font-size: 18px;
+                border-radius: 14px;
+            }
+
+            .newyear .sv h3 {
+                margin: 2px 0 4px;
+                padding-right: 18px;
+                font-size: 15px;
+                line-height: 1.28;
+            }
+
+            .newyear .sv p {
+                font-size: 13.5px;
+                line-height: 1.48;
+            }
+
+            .newyear .sv .btn {
+                position: absolute;
+                inset: 0;
+                z-index: 4;
+                grid-area: auto;
+                justify-self: stretch;
+                align-self: stretch;
+                align-items: flex-start;
+                justify-content: flex-end;
+                height: auto;
+                margin: 0;
+                padding: 15px 16px;
+                border-radius: inherit;
+                font-size: 0;
+                transform: none !important;
+            }
+
+            .newyear .sv .btn::after {
+                font-size: 16px;
+                line-height: 1.4;
+            }
+
+            /* why me: one list, education below */
+            .newyear .why-wrap {
+                flex: 1;
+                grid-template-rows: 1fr auto;
+                gap: 10px;
+            }
+
+            .newyear .glass.why-list:not(.hud) {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 0;
+                padding: 2px 18px;
+                border: 1px solid var(--line);
+                border-radius: 22px;
+                background: var(--card);
+            }
+
+            .newyear .why-item {
+                flex-direction: row;
+                align-items: center;
+                gap: 14px;
+                padding: 9px 0;
+                border: 0;
+                border-bottom: 1px solid var(--line);
+                border-radius: 0;
+                background: none;
+            }
+
+            .newyear .why-item:last-child {
+                border-bottom: 0;
+            }
+
+            .newyear .why-item .ny-beam {
+                display: none;
+            }
+
+            .newyear .why-item i {
+                flex: 0 0 38px;
+                width: 38px;
+                height: 38px;
+                font-size: 15px;
+                border-radius: 12px;
+            }
+
+            .newyear .why-item h3 {
+                margin: 0;
+                font-size: 14.5px;
+            }
+
+            .newyear .why-item p {
+                font-size: 13.5px;
+            }
+
+            .newyear .edu-col {
+                gap: 10px;
+            }
+
+            .newyear .edu {
+                gap: 13px;
+                padding: 14px 16px;
+                border-radius: 22px;
+            }
+
+            .newyear .edu-ic {
+                width: 42px;
+                height: 42px;
+                font-size: 17px;
+                border-radius: 14px;
+            }
+
+            .newyear .edu h3 {
+                font-size: 14px;
+                line-height: 1.3;
+            }
+
+            .newyear .edu p {
+                font-size: 13px;
+            }
+
+            .newyear .edu .tag {
+                margin-top: 6px;
+                padding: 2px 9px;
+                font-size: 11.5px;
+            }
+
+            /* contact: headline and details left, form right */
+            .newyear #contact>.wrap {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+                grid-template-rows: auto 1fr;
+                gap: 18px 20px;
+            }
+
+            .newyear .ct-grid {
+                display: contents;
+            }
+
+            .newyear .ct-big {
+                margin: 0;
+                font-size: clamp(38px, 4.4vw, 64px);
+                line-height: 1.02;
+            }
+
+            .newyear .form {
+                grid-column: 2;
+                grid-row: 1 / span 2;
+            }
+
+            .newyear .ft-word {
+                height: clamp(100px, 10vw, 150px);
+                margin-bottom: 158px;
+            }
+        }
+
+        @media (min-width: 1100px) {
+            /* the message box takes up whatever height is left */
+            .newyear .form,
+            .newyear #ctForm {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .newyear #ctForm,
+            .newyear #ctForm>.fg:has(textarea) {
+                flex: 1;
+            }
+
+            .newyear #ctForm>.fg:has(textarea) {
+                display: flex;
+            }
+
+            .newyear .f-msg:empty {
+                display: none;
+            }
+        }
+
+        /* narrow desktops */
+        @media (min-width: 1024px) and (max-width: 1280px) {
+            .newyear .hs:not(.pinned) .pj.open {
+                flex-grow: 3;
+            }
+
+            .newyear .pj:not(.open) .pj-body {
+                padding: 0 14px 18px;
+            }
+
+            .newyear .pj:not(.open) .pj-body h3 {
+                font-size: 13px;
+            }
+
+            .newyear :is(#skills, #services, #experience, #why) .sec-note {
+                font-size: 14px;
+            }
+
+            .newyear .edu .tag {
+                font-size: 11px;
+                white-space: nowrap;
+            }
+        }
+
+        /* low laptop screens: the whole home scene still fits */
+        @media (min-width: 1000px) and (max-height: 759px) {
+            .newyear #hero {
+                --water: 96px;
+                min-height: max(100svh, 620px);
+                gap: 12px;
+                padding: 84px 0 calc(var(--water) + 34px);
+            }
+
+            .newyear .hero-name {
+                font-size: clamp(56px, min(9.5vw, 16vh), 138px);
+            }
+
+            .ny-stage {
+                height: clamp(120px, min(19vw, 32vh), 280px);
+            }
+
+            .newyear .hud {
+                bottom: calc(-34px - var(--water) + 18px);
+            }
+
+            .ny-count {
+                padding: 14px;
+            }
+        }
     </style>
 </head>
 
@@ -2617,6 +5736,8 @@
     <div class="cur-dot" aria-hidden="true"></div>
     <div class="cur-ring" aria-hidden="true"></div>
     <canvas id="snow" aria-hidden="true"></canvas>
+    <canvas id="nyAir" class="ny-only" aria-hidden="true"></canvas>
+    <div id="nyFuse" class="ny-only" aria-hidden="true"><i></i><b></b></div>
     <div id="santa" aria-hidden="true"></div>
 
     <div id="loader" aria-hidden="true">
@@ -2638,6 +5759,7 @@
                     </svg></span><span>soudev</span></a>
             <nav aria-label="Main">
                 <ul class="nav-pill glass">
+                    <li><a href="#hero">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#experience">Experience</a></li>
@@ -2665,6 +5787,7 @@
         <!-- ================= HERO ================= -->
         <section id="hero" aria-label="Introduction">
             <canvas id="blob" aria-hidden="true"></canvas>
+            <canvas id="nySky" class="ny-only" aria-hidden="true"></canvas>
             <div class="xmas-lights" aria-hidden="true"></div>
             <div class="wrap">
                 <div class="hero-meta fade-up">
@@ -2675,12 +5798,14 @@
                 </div>
             </div>
 
-            <div class="wrap">
+            <div class="wrap hero-mid">
                 <h1 class="hero-name">
                     <span class="ln l1"><span>Sourav</span></span>
                     <span class="ln l2"><span>Dan</span></span>
                     <span class="sr-only">, Web Designer and Frontend Developer</span>
                 </h1>
+                <!-- the drone light show is drawn in this space -->
+                <div id="nyStage" class="ny-stage ny-only" aria-hidden="true"></div>
             </div>
 
             <div class="wrap">
@@ -2696,6 +5821,24 @@
                                     class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Download CV</a>
                         </div>
                     </div>
+                    <aside class="ny-count ny-only fade-up d2" aria-label="New Year countdown">
+                        <div class="ny-top">
+                            <p class="ny-label" id="nyLabel"><span class="ny-y">2027</span> starts in</p>
+                            <button type="button" class="ny-fire" id="nyFire" aria-label="Launch a firework"><i class="fa-solid fa-burst"
+                                    aria-hidden="true"></i><span>Launch<span> a firework</span></span></button>
+                        </div>
+                        <div class="ny-clock" id="nyClock" role="timer" aria-label="Time left until midnight">
+                            <div data-u="d"><b>00</b><small>Days</small></div>
+                            <div data-u="h"><b>00</b><small>Hours</small></div>
+                            <div data-u="m"><b>00</b><small>Minutes</small></div>
+                            <div data-u="s"><b>00</b><small>Seconds</small></div>
+                        </div>
+                        <div class="ny-year" id="nyYear" hidden>
+                            <p><b id="nyDay">Day 1</b> of <span id="nyTotal">365</span>. <span>What should we build first?</span> <a
+                                    href="#contact">Start a project</a></p>
+                            <div class="bar" aria-hidden="true"><i></i></div>
+                        </div>
+                    </aside>
                     <div class="hud glass fade-up d2">
                         <div><b><span class="cnt" data-t="3.5">0</span><em>+</em></b><small>Years exp.</small></div>
                         <div><b><span class="cnt" data-t="50">0</span><em>+</em></b><small>Websites</small></div>
@@ -2735,13 +5878,21 @@
             <div class="band b2" aria-hidden="true">
                 <div class="mq">
                     <div class="mq-set">
-                        <span>Travel portals</span><span class="star">✦</span><span>CRM dashboards</span><span
+                        <span class="std-only">Travel portals</span><span class="star std-only">✦</span><span class="std-only">CRM dashboards</span><span
                             class="star">✦</span>
-                        <span>Landing pages</span><span class="star">✦</span><span>E-commerce</span><span
+                        <span class="std-only">Landing pages</span><span class="star std-only">✦</span><span class="std-only">E-commerce</span><span
                             class="star">✦</span>
-                        <span>Corporate sites</span><span class="star">✦</span><span>UI/UX design</span><span
+                        <span class="std-only">Corporate sites</span><span class="star std-only">✦</span><span class="std-only">UI/UX design</span><span
                             class="star">✦</span>
-                        <span>Design systems</span><span class="star">✦</span>
+                        <span class="std-only">Design systems</span><span class="star std-only">✦</span>
+                        <span class="ny-only">Happy New Year <b class="ny-y">2027</b></span><span class="star ny-only">✦</span>
+                        <span class="ny-only">শুভ নববর্ষ</span><span class="star ny-only">✦</span>
+                        <span class="ny-only">नया साल मुबारक</span><span class="star ny-only">✦</span>
+                        <span class="ny-only">Feliz Año Nuevo</span><span class="star ny-only">✦</span>
+                        <span class="ny-only">Bonne Année</span><span class="star ny-only">✦</span>
+                        <span class="ny-only">新年快乐</span><span class="star ny-only">✦</span>
+                        <span class="ny-only">あけましておめでとう</span><span class="star ny-only">✦</span>
+                        <span class="ny-only">Frohes Neues Jahr</span><span class="star ny-only">✦</span>
                     </div>
                 </div>
             </div>
@@ -2908,8 +6059,8 @@
             <div class="wrap">
                 <div class="sec-top">
                     <h2 class="sec-title rv">Work <span class="o">experience</span></h2>
-                    <p class="sec-note rv">From intern to senior developer across four teams. Hover a role to see what I
-                        worked on.</p>
+                    <p class="sec-note rv">From intern to senior developer across four teams. <span class="std-only">Hover a
+                            role to see what I worked on.</span></p>
                 </div>
                 <div class="xp">
                     <article class="xp-row rv" tabindex="0">
@@ -3290,7 +6441,7 @@
             <div class="wrap">
                 <div class="sec-top">
                     <h2 class="sec-title rv">Kind <span class="o">words</span></h2>
-                    <p class="sec-note rv">From clients and teammates I’ve worked with. Hover to pause.</p>
+                    <p class="sec-note rv">From clients and teammates I’ve worked with. <span class="on-hover">Hover to pause.</span></p>
                 </div>
             </div>
             <div class="tq rv" tabindex="0" aria-label="Client testimonials">
@@ -3354,7 +6505,8 @@
         <!-- ================= CONTACT ================= -->
         <section id="contact" class="section">
             <div class="wrap">
-                <h2 class="ct-big rv">Let’s work<br><span class="o">together</span></h2>
+                <h2 class="ct-big rv"><span class="std-only">Let’s work<br><span class="o">together</span></span><span
+                        class="ny-only">Let’s build<br><span class="o"><span class="ny-y">2027</span> together</span></span></h2>
                 <div class="ct-grid">
                     <div class="ct-side rv">
                         <a href="mailto:soudeveloper07@gmail.com" class="ct-mail glass"><small>Email
@@ -3417,7 +6569,14 @@
         </div>
     </footer>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script>
+    <script>
+        // Three.js draws the blob and wave of the other themes; New Year does not need the download
+        if (!document.documentElement.classList.contains("newyear")) {
+            const s = document.createElement("script");
+            s.src = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"; s.async = false;
+            document.head.append(s);
+        }
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js" defer></script>
 <script type="text/javascript"> (function(c,l,a,r,i,t,y){ c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)}; t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i; y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y); })(window, document, "clarity", "script", "zqxdx3inuj"); </script>
     <script>
@@ -3437,6 +6596,7 @@
                 setTimeout(() => { loader.remove(); document.body.classList.add("settled"); }, 1500);
             }
             if (reduce) { finishLoad(); document.body.classList.add("settled"); }
+            else if (window.NewYear && NewYear.intro) NewYear.intro(finishLoad); // the shell bursts, then the page opens
             else {
                 const start = performance.now(), dur = 1300;
                 (function tick(now) {
@@ -3504,14 +6664,18 @@
                 let cur = "hero";
                 secs.forEach(s => { if (s.getBoundingClientRect().top < innerHeight * 0.45) cur = s.id; });
                 if (cur === "why" || cur === "testimonials") cur = "services";
-                navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + cur));
+                const row = document.getElementById(cur).offsetTop; // sections that sit side by side light up together
+                navLinks.forEach(a => {
+                    const s = $(a.getAttribute("href"));
+                    a.classList.toggle("active", s.id === cur || (secs.includes(s) && s.offsetTop === row));
+                });
             }
 
             /* ---------- Horizontal projects (desktop) ---------- */
             const hs = $(".hs"), track = $("#hsTrack"), hsBar = $("#hsBar");
             let dist = 0;
             function setupHS() {
-                const pin = innerWidth >= 1024 && !reduce;
+                const pin = innerWidth >= 1024 && !reduce && !document.documentElement.classList.contains("newyear");
                 hs.classList.toggle("pinned", pin);
                 track.style.transform = "";
                 if (pin) {
@@ -3588,7 +6752,7 @@
                 emailjs.init({ publicKey: "XwpEK56S-qhUDmPz4" });
                 emailjs.sendForm("service_0d3hnjr", "template_re98en6", form)
                     .then(() => emailjs.sendForm("service_0d3hnjr", "template_dpxivoe", form))
-                    .then(() => { form.reset(); fMsg.className = "f-msg ok"; fMsg.textContent = "Message sent. Thanks for reaching out, I’ll reply within 24 hours."; })
+                    .then(() => { form.reset(); fMsg.className = "f-msg ok"; fMsg.textContent = "Message sent. Thanks for reaching out, I’ll reply within 24 hours."; window.NewYear && NewYear.thanks(); })
                     .catch(err => { console.error("EmailJS error:", err); fMsg.className = "f-msg err"; fMsg.textContent = "Message not sent. Check your connection and try again, or email soudeveloper07@gmail.com."; })
                     .finally(() => { btn.disabled = false; btn.innerHTML = '<i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send message'; });
             });
@@ -3599,7 +6763,7 @@
         ===================================================================== */
         window.addEventListener("load", () => {
             const canvas = document.getElementById("blob");
-            if (!window.THREE || !canvas) return;
+            if (!window.THREE || !canvas || document.documentElement.classList.contains("newyear")) return;
             const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
             const mobile = innerWidth < 900;
             const XM = document.documentElement.classList.contains("xmas");
@@ -3756,7 +6920,7 @@
         ===================================================================== */
         window.addEventListener("load", () => {
             const canvas = document.querySelector("canvas.webgl");
-            if (!window.THREE || !canvas) return;
+            if (!window.THREE || !canvas) return; // not loaded for the New Year theme
             const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
             /* ---------- Renderer ---------- */
@@ -4048,6 +7212,1019 @@
             });
             raf = requestAnimationFrame(frame);
         });
+    </script>
+    <script>
+        /* =====================================================================
+           NEW YEAR — countdown, drone light show, fireworks over Howrah Bridge,
+           sky lanterns and the city behind the whole page
+           Runs only while <html> has class "newyear".
+        ===================================================================== */
+        (() => {
+            if (!document.documentElement.classList.contains("newyear")) return;
+            const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+            const fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
+            const TAU = Math.PI * 2;
+            const rnd = (a, b) => a + Math.random() * (b - a);
+            const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+            const pick = a => a[Math.floor(Math.random() * a.length)];
+            const byId = id => document.getElementById(id);
+
+            /* ---------- Which year? Nov–Dec count down, Jan–Oct celebrate the current year ---------- */
+            const today = new Date();
+            const YEAR = today.getFullYear() + (today.getMonth() >= 10 ? 1 : 0);
+            const midnight = new Date(YEAR, 0, 1).getTime();
+            document.querySelectorAll(".ny-y").forEach(el => el.textContent = YEAR);
+
+            /* ---------- Drone formations (edit the words and seconds here) ---------- */
+            const FORMATIONS = [[String(YEAR), 9], ["</>", 3.5], ["HELLO", 3.5]];
+
+            /* ---------- Soft round sprites ---------- */
+            function sprite(rgb, core) {
+                const c = document.createElement("canvas"); c.width = c.height = 64;
+                const g = c.getContext("2d"), gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+                gr.addColorStop(0, "rgba(255,255,255,1)");
+                gr.addColorStop(core, `rgba(${rgb},.95)`);
+                gr.addColorStop(core + .16, `rgba(${rgb},.26)`);
+                gr.addColorStop(1, `rgba(${rgb},0)`);
+                g.fillStyle = gr; g.fillRect(0, 0, 64, 64);
+                return c;
+            }
+            const sGold = sprite("255,205,120", .26), sWhite = sprite("255,248,230", .3), sRed = sprite("255,80,70", .22), sEmber = sprite("255,74,66", .24);
+            function dot(ctx, s, x, y, d, a) {
+                ctx.globalAlpha = a;
+                ctx.drawImage(s, x - d / 2, y - d / 2, d, d);
+            }
+
+            /* =================================================================
+               FIREWORKS — every spark follows a closed-form path (drag + gravity),
+               so trails are drawn by looking back in time instead of storing history
+            ================================================================= */
+            const PALETTES = [["#FFD98A", "#FFF6DC"], ["#FF4F4A", "#FFD98A"], ["#FF3D55", "#FFE1D6"], ["#FF7FA0", "#FFF6DC"], ["#FF9A5C", "#FFF1CC"]];
+            const KINDS = {
+                peony: { n: 84, drag: 2.5, g: 62, life: 2, tail: .3 },
+                willow: { n: 58, drag: 1.7, g: 105, life: 3, tail: .75 },
+                ring: { n: 40, drag: 2.6, g: 50, life: 1.8, tail: .22 }
+            };
+            const TRAIL = [[1, .9, .22], [.55, 1.4, .5], [.2, 2.1, 1]];
+
+            function Show() {
+                const rockets = [], bursts = [];
+                let gain = 1; // brightness of the bursts
+                function burst(x, y, size, kind, age) {
+                    const K = KINDS[kind], sparks = [], tilt = rnd(.3, .8), spin = rnd(0, TAU);
+                    for (let i = 0; i < K.n; i++) {
+                        if (kind === "ring") {
+                            const a = i / K.n * TAU, ex = Math.cos(a), ey = Math.sin(a) * tilt;
+                            sparks.push([ex * Math.cos(spin) - ey * Math.sin(spin), ex * Math.sin(spin) + ey * Math.cos(spin)]);
+                        } else {
+                            // even spread over a sphere, seen from the front
+                            const u = 1 - 2 * (i + .5) / K.n, s = Math.sqrt(1 - u * u), a = i * 2.39996, j = rnd(.86, 1.06);
+                            sparks.push([Math.cos(a) * s * j, u * j]);
+                        }
+                    }
+                    bursts.push({ x, y, size, K, sparks, t: age || 0, pal: kind === "willow" ? PALETTES[0] : pick(PALETTES), seed: rnd(0, 9) });
+                }
+                function launch(x, y, size, from, x0) {
+                    if (rockets.length + bursts.length > 12) return;
+                    const kind = Math.random() < .56 ? "peony" : Math.random() < .62 ? "willow" : "ring";
+                    rockets.push({ x, y, x0: x0 === undefined ? x + rnd(-40, 40) : x0, y0: from, size, kind, t: 0, dur: clamp((from - y) / 480, .5, 1.15) });
+                }
+                function drawBurst(ctx, b) {
+                    const { K, size, t, pal } = b;
+                    const at = (d, tt) => {
+                        const e = 1 - Math.exp(-K.drag * tt);
+                        return [b.x + d[0] * size * e, b.y + d[1] * size * e + K.g * (tt / K.drag - e / (K.drag * K.drag))];
+                    };
+                    if (t < .3) dot(ctx, sGold, b.x, b.y, size * 2.4, (1 - t / .3) * .5);
+                    const late = clamp((t / K.life - .45) / .55, 0, 1), fade = 1 - late * late;
+                    for (const [back, width, alpha] of TRAIL) {
+                        const t0 = Math.max(0, t - K.tail * back), tm = (t0 + t) / 2;
+                        ctx.lineWidth = width;
+                        ctx.globalAlpha = alpha * fade * .9 * gain;
+                        for (let half = 0; half < 2; half++) {
+                            ctx.strokeStyle = t < .12 ? "#fff" : pal[half];
+                            ctx.beginPath();
+                            for (let i = half; i < b.sparks.length; i += 2) {
+                                if (late > .3 && Math.sin(t * 34 + i * 7.3 + b.seed) < late - .5) continue; // twinkle out
+                                const p = at(b.sparks[i], t0), q = at(b.sparks[i], tm), r = at(b.sparks[i], t);
+                                ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.lineTo(r[0], r[1]);
+                            }
+                            ctx.stroke();
+                        }
+                    }
+                }
+                function draw(ctx, dt, bright) {
+                    gain = bright || 1;
+                    ctx.globalCompositeOperation = "lighter";
+                    ctx.lineCap = "round";
+                    for (let i = rockets.length - 1; i >= 0; i--) {
+                        const r = rockets[i]; r.t += dt;
+                        const p = r.t / r.dur;
+                        if (p >= 1) { burst(r.x, r.y, r.size, r.kind); rockets.splice(i, 1); continue; }
+                        const pos = q => { q = clamp(q, 0, 1); const e = 1 - (1 - q) * (1 - q); return [r.x0 + (r.x - r.x0) * e, r.y0 + (r.y - r.y0) * e]; };
+                        const h = pos(p);
+                        ctx.strokeStyle = "#FFD98A";
+                        [[.16, 1, .3], [.07, 1.8, .7]].forEach(([b, w, a]) => {
+                            const q = pos(p - b);
+                            ctx.lineWidth = w; ctx.globalAlpha = a * (1 - p * .5);
+                            ctx.beginPath(); ctx.moveTo(q[0], q[1]); ctx.lineTo(h[0], h[1]); ctx.stroke();
+                        });
+                        dot(ctx, sWhite, h[0], h[1], 9, 1 - p * .4);
+                    }
+                    for (let i = bursts.length - 1; i >= 0; i--) {
+                        const b = bursts[i]; b.t += dt;
+                        if (b.t >= b.K.life) { bursts.splice(i, 1); continue; }
+                        drawBurst(ctx, b);
+                    }
+                    ctx.globalAlpha = 1;
+                    ctx.globalCompositeOperation = "source-over";
+                }
+                return { launch, burst, draw };
+            }
+
+            /* Runs draw(dt, T) only while the canvas is on screen and the tab is visible */
+            function animate(canvas, draw) {
+                let on = false, raf = 0, last = 0, T = 0;
+                function frame(now) {
+                    const dt = Math.min((now - last) / 1000, .05); last = now; T += dt;
+                    draw(dt, T);
+                    raf = requestAnimationFrame(frame);
+                }
+                function sync() {
+                    cancelAnimationFrame(raf);
+                    if (on && !document.hidden) { last = performance.now(); raf = requestAnimationFrame(frame); }
+                }
+                new IntersectionObserver(([e]) => { on = e.isIntersecting; sync(); }).observe(canvas);
+                document.addEventListener("visibilitychange", sync);
+            }
+
+            /* =================================================================
+               HOME SCENE
+            ================================================================= */
+            const hero = byId("hero"), sky = byId("nySky"), stage = byId("nyStage");
+            const out = sky.getContext("2d");
+            if (!out) return;
+            const scene = document.createElement("canvas"), sc = scene.getContext("2d");
+            const still = document.createElement("canvas"), st = still.getContext("2d");
+            const show = Show();
+            let W = 0, H = 0, water = 0, shore = 0, dpr = 1, box = null, bridge = null, waterFill = null;
+
+            /* ---------- Still layer: stars, city, Howrah Bridge ---------- */
+            function seeded(s) { return () => (s = (s * 16807) % 2147483647) / 2147483647; }
+            function drawCity(st, W, shore, stars) {
+                const R = seeded(2027);
+                st.fillStyle = "#fff";
+                for (let i = 0, n = stars ? Math.round(W * shore / 7000) : 0; i < n; i++) {
+                    st.globalAlpha = .15 + R() * .55;
+                    const s = R() < .12 ? 1.8 : 1;
+                    st.fillRect(R() * W, R() * shore * .62, s, s);
+                }
+                st.globalAlpha = 1;
+                [["#5E1A2C", 30, 62, .1], ["#1F0812", 12, 44, .3]].forEach(([color, lo, hi, lit]) => {
+                    for (let x = -10; x < W + 10;) {
+                        const w = 14 + R() * 34, h = lo + R() * R() * hi, y = shore - h;
+                        st.fillStyle = color; st.fillRect(x, y, w + 1, h);
+                        if (R() < .14) st.fillRect(x + w / 2, y - 12, 1.5, 12);
+                        st.fillStyle = "#FFD08A";
+                        for (let wy = y + 5; wy < shore - 5; wy += 6)
+                            for (let wx = x + 4; wx < x + w - 4; wx += 5)
+                                if (R() < lit) { st.globalAlpha = .25 + R() * .6; st.fillRect(wx, wy, 2, 2.5); }
+                        st.globalAlpha = 1;
+                        x += w + (R() < .2 ? R() * 14 : 0);
+                    }
+                });
+            }
+            function drawBridge(st, W, shore, cx, L) {
+                // real proportions in feet: 325 anchor arm, 468 cantilever arm, 564 suspended span (mirrored)
+                const u = L / 2150, tall = clamp(L * .142, 60, 190), deck = shore - tall * .16, low = deck - tall * .1;
+                const top = d => low - tall * (d > 750 ? .24 + .66 * Math.pow((1075 - d) / 325, 1.25)
+                    : d > 282 ? .24 + .66 * Math.pow((d - 282) / 468, 1.5) : .24 + .05 * (1 - (d / 282) ** 2));
+                const steel = st.createLinearGradient(0, low - tall * .9, 0, shore);
+                steel.addColorStop(0, "#FF6A5A"); steel.addColorStop(.55, "#FFB877"); steel.addColorStop(1, "#FFE9BF");
+                st.strokeStyle = steel; st.lineCap = "round"; st.lineJoin = "round";
+                const line = (w, a, path) => { st.lineWidth = w; st.globalAlpha = a; st.beginPath(); path(); st.stroke(); };
+                const heavy = clamp(L / 520, 1.2, 2.4);
+                // lattice
+                const step = 1075 / 24;
+                line(heavy * .5, .8, () => {
+                    for (let i = -24; i <= 24; i++) {
+                        const x = cx + i * step * u, d = Math.abs(i * step);
+                        st.moveTo(x, top(d)); st.lineTo(x, low);
+                        if (Math.abs(d - 750) > 20) { st.moveTo(x, low); st.lineTo(x, deck); }
+                        if (i < 24) {
+                            // K-bracing, like the real trusses
+                            const nx = x + step * u, nd = Math.abs((i + 1) * step), out = i >= 0;
+                            const mx = out ? x : nx, my = (top(out ? d : nd) + low) / 2, ex = out ? nx : x, ed = out ? nd : d;
+                            st.moveTo(ex, top(ed)); st.lineTo(mx, my); st.lineTo(ex, low);
+                        }
+                    }
+                });
+                // chords and deck
+                line(heavy, .95, () => { for (let d = -1075; d <= 1075; d += 10) { const x = cx + d * u, y = top(Math.abs(d)); d === -1075 ? st.moveTo(x, y) : st.lineTo(x, y); } });
+                line(heavy * .8, .85, () => { st.moveTo(cx - 1075 * u, low); st.lineTo(cx + 1075 * u, low); });
+                st.globalAlpha = 1; st.fillStyle = "#300C19"; st.fillRect(0, deck, W, 5);
+                line(1, .7, () => { st.moveTo(0, deck); st.lineTo(W, deck); });
+                // towers and piers
+                [-1, 1].forEach(s => {
+                    const x = cx + s * 750 * u, w = heavy * 2.6;
+                    line(heavy * 1.25, 1, () => { st.moveTo(x - w, shore); st.lineTo(x - w * .5, top(750)); st.moveTo(x + w, shore); st.lineTo(x + w * .5, top(750)); });
+                    st.globalAlpha = 1; st.fillStyle = "#300C19"; st.fillRect(x - w * 2, shore - 6, w * 4, 6);
+                });
+                // festoon lights
+                st.globalCompositeOperation = "lighter";
+                for (let d = -1075; d <= 1075; d += 1075 / 30) dot(st, sGold, cx + d * u, top(Math.abs(d)), heavy * 4.2, .9);
+                [-1, 1].forEach(s => dot(st, sWhite, cx + s * 750 * u, top(750) - 3, heavy * 11, 1));
+                st.globalCompositeOperation = "source-over"; st.globalAlpha = 1;
+                return { deck, left: cx - 750 * u, right: cx + 750 * u };
+            }
+            /* on wide screens one tower stands between the buttons and the countdown, the other just past it */
+            function heroBridge(st, W, shore) {
+                let cx = W / 2, L = W < 700 ? W * 1.2 : W;
+                if (W >= 900) {
+                    const o = hero.getBoundingClientRect().left, cta = hero.querySelector(".hero-cta .btn:last-child").getBoundingClientRect(), p = hero.querySelector(".ny-count").getBoundingClientRect();
+                    const a = (cta.right + p.left) / 2 - o, b = p.right - o + (W - p.right + o) * .5;
+                    cx = (a + b) / 2; L = (b - a) * 2150 / 1500;
+                }
+                return drawBridge(st, W, shore, cx, L);
+            }
+
+            /* ---------- Fanush (paper sky lanterns) ---------- */
+            const lanternArt = (() => {
+                const c = document.createElement("canvas"); c.width = 160; c.height = 200;
+                const g = c.getContext("2d");
+                const halo = g.createRadialGradient(80, 104, 6, 80, 104, 80);
+                halo.addColorStop(0, "rgba(255,170,80,.5)"); halo.addColorStop(1, "rgba(255,150,70,0)");
+                g.fillStyle = halo; g.fillRect(0, 0, 160, 200);
+                const paper = g.createLinearGradient(0, 50, 0, 150);
+                paper.addColorStop(0, "#C9472F"); paper.addColorStop(.45, "#FF8A3D"); paper.addColorStop(.85, "#FFD98A"); paper.addColorStop(1, "#FFF6DC");
+                g.fillStyle = paper;
+                g.beginPath(); g.moveTo(60, 148); g.bezierCurveTo(50, 118, 42, 98, 44, 76); g.bezierCurveTo(46, 50, 114, 50, 116, 76); g.bezierCurveTo(118, 98, 110, 118, 100, 148); g.closePath(); g.fill();
+                g.strokeStyle = "rgba(120,40,20,.35)"; g.lineWidth = 1.6;
+                g.beginPath(); g.moveTo(72, 148); g.quadraticCurveTo(62, 100, 68, 58); g.moveTo(88, 148); g.quadraticCurveTo(98, 100, 92, 58); g.stroke();
+                g.fillStyle = "#5A2414"; g.fillRect(59, 147, 42, 3.5);
+                g.fillStyle = "#fff"; g.beginPath(); g.ellipse(80, 141, 7, 10, 0, 0, TAU); g.fill();
+                return c;
+            })();
+            function Lanterns(n, minX, margins, dim) {
+                // behind page content the big ones keep to the side margins, so they never sit under text
+                const place = l => { l.x = margins && l.z > .5 ? (Math.random() < .5 ? rnd(.004, .046) : rnd(.954, .996)) : rnd(minX, 1); };
+                const list = Array.from({ length: n }, (_, i) => ({ y: (i + Math.random()) / n, z: margins ? (i % 2 ? rnd(.7, 1) : rnd(.05, .35)) : rnd(.3, 1), v: rnd(9, 20), ph: rnd(0, TAU) }));
+                list.forEach(place);
+                return (ctx, w, h, dt, T, drift) => {
+                    for (const l of list) {
+                        l.y -= (l.v * (.5 + l.z) * dt + drift * l.z) / h;
+                        if (l.y < -.12) { l.y = 1; place(l); } else if (l.y > 1.02) l.y = -.1;
+                        const s = 24 + l.z * 40;
+                        ctx.globalAlpha = clamp((1 - l.y) * 7, 0, 1) * (.5 + l.z * .4 + Math.sin(T * 9 + l.ph * 5) * .06) * (dim || 1);
+                        ctx.drawImage(lanternArt, l.x * w + Math.sin(T * .45 + l.ph) * 16 - s / 2, l.y * h - s / 2, s, s * 1.25);
+                    }
+                    ctx.globalAlpha = 1;
+                };
+            }
+
+            /* ---------- Drones ---------- */
+            function sample(text, b, tight) {
+                const gap = clamp(b.w / 60, 5.4, tight || 9.6), c = document.createElement("canvas");
+                const g = c.getContext("2d", { willReadFrequently: true }), face = s => `800 ${s}px Unbounded, "Segoe UI", sans-serif`;
+                g.font = face(100);
+                const size = Math.min(b.w * .98 / g.measureText(text).width, b.h / 74) * 100;
+                c.width = Math.ceil(b.w); c.height = Math.ceil(b.h);
+                g.font = face(size); g.textAlign = "center"; g.textBaseline = "alphabetic";
+                g.fillText(text, b.w / 2, b.h / 2 + size * .36);
+                const px = g.getImageData(0, 0, c.width, c.height).data, pts = [];
+                for (let y = gap / 2; y < c.height; y += gap)
+                    for (let x = gap / 2; x < c.width; x += gap)
+                        if (px[(Math.floor(y) * c.width + Math.floor(x)) * 4 + 3] > 130) pts.push([b.x + x, b.y + y]);
+                pts.sort((p, q) => p[0] - q[0]);
+                pts.gap = gap;
+                return pts;
+            }
+            function Swarm() {
+                const drones = [];
+                let gap = 8;
+                return {
+                    size: () => drones.length,
+                    clear() { drones.length = 0; },
+                    form(pts, T, speed, home) {
+                        while (drones.length < pts.length) { const p = home(); drones.push({ x: p[0], y: p[1], a: 0, ph: rnd(0, TAU) }); }
+                        drones.sort((a, b) => a.x - b.x);
+                        drones.forEach((d, i) => {
+                            // spread the drones over the points; spare ones share a spot and go dark
+                            const k = Math.floor(i * pts.length / drones.length), lead = i === 0 || Math.floor((i - 1) * pts.length / drones.length) !== k;
+                            d.x0 = d.x; d.y0 = d.y; d.a0 = d.a;
+                            d.x1 = pts[k][0]; d.y1 = pts[k][1]; d.a1 = lead ? 1 : 0;
+                            d.t0 = T + rnd(0, .7) * speed; d.dur = rnd(1.3, 2.1) * speed; d.arc = rnd(-26, 26) * speed;
+                        });
+                        gap = pts.gap;
+                    },
+                    draw(ctx, T) {
+                        ctx.globalCompositeOperation = "lighter";
+                        const size = gap * 1.5;
+                        for (const d of drones) {
+                            let p = reduce ? 1 : clamp((T - d.t0) / d.dur, 0, 1);
+                            p = p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+                            const s = Math.sin(p * Math.PI);
+                            d.x = d.x0 + (d.x1 - d.x0) * p + d.arc * s; d.y = d.y0 + (d.y1 - d.y0) * p + d.arc * .5 * s;
+                            d.a = d.a0 + (d.a1 - d.a0) * p;
+                            if (d.a < .02) continue;
+                            const wave = .5 + .5 * Math.sin(d.x * .013 - T * 1.7);
+                            const x = d.x + Math.sin(T * 1.1 + d.ph) * .7, y = d.y + Math.cos(T * 1.3 + d.ph) * .9;
+                            // red drones with a gold wave passing through
+                            dot(ctx, sEmber, x, y, size * 1.12, d.a);
+                            if (wave > .5) dot(ctx, sGold, x, y, size * 1.12, d.a * (wave - .5) * 2);
+                        }
+                        ctx.globalAlpha = 1; ctx.globalCompositeOperation = "source-over";
+                    }
+                };
+            }
+            const swarm = Swarm();
+            let shapes = new Map(), fi = 0, holdUntil = 0, lastDigit = null;
+            function form(text, T, speed) {
+                if (!shapes.has(text)) shapes.set(text, sample(text, box));
+                swarm.form(shapes.get(text), T, speed, () => [rnd(bridge.left, bridge.right), bridge.deck - 4]);
+            }
+            function direct(T) {
+                const left = midnight - Date.now();
+                if (left > 0 && left <= 10000) { // last ten seconds: the drones count down
+                    const n = Math.ceil(left / 1000);
+                    if (n !== lastDigit) { lastDigit = n; form(String(n), T, .22); holdUntil = T + 1.2; fi = 0; }
+                    return;
+                }
+                if (T < holdUntil) return;
+                const [text, secs] = FORMATIONS[fi];
+                form(text, T, 1); holdUntil = T + secs + 2; fi = (fi + 1) % FORMATIONS.length;
+            }
+
+            /* ---------- Traffic on the deck, sparkler on the cursor ---------- */
+            const traffic = () => Array.from({ length: 16 }, (_, i) => ({ p: Math.random(), v: rnd(.018, .04) * (i % 2 ? 1 : -1) }));
+            const cars = traffic(), heroLanterns = Lanterns(6, innerWidth < 900 ? 0 : .42, false, innerWidth < 900 ? .6 : 1);
+            function drawCars(ctx, dt, W, deck, cars) {
+                ctx.globalCompositeOperation = "lighter";
+                for (const c of cars) {
+                    c.p = (c.p + c.v * dt * 900 / Math.max(W, 600) + 1) % 1;
+                    dot(ctx, c.v > 0 ? sWhite : sRed, c.p * W, deck - (c.v > 0 ? 1 : 3), 7, .9);
+                }
+                ctx.globalAlpha = 1; ctx.globalCompositeOperation = "source-over";
+            }
+            const glints = [];
+            function drawGlints(ctx, dt) {
+                if (!glints.length) return;
+                ctx.globalCompositeOperation = "lighter"; ctx.strokeStyle = "#FFD98A"; ctx.lineWidth = 1.3;
+                for (let i = glints.length - 1; i >= 0; i--) {
+                    const g = glints[i]; g.t += dt;
+                    if (g.t > g.life) { glints.splice(i, 1); continue; }
+                    g.vy += 260 * dt; g.x += g.vx * dt; g.y += g.vy * dt;
+                    ctx.globalAlpha = 1 - g.t / g.life;
+                    ctx.beginPath(); ctx.moveTo(g.x, g.y); ctx.lineTo(g.x - g.vx * .05, g.y - g.vy * .05); ctx.stroke();
+                }
+                ctx.globalAlpha = 1; ctx.globalCompositeOperation = "source-over";
+            }
+
+            /* =================================================================
+               THE SHELL MAN — walks in, lights the shell, and its burst opens the site.
+               On wide screens he stays on the riverbank and lights more of them.
+               He is measured in his own units: 100 = his height, feet at y 0.
+            ================================================================= */
+            const LIGHT = -50, REST = -104, STRIDE = 62; // where he lights the fuse, where he waits, one full step cycle
+            const sSmoke = (() => {
+                const c = document.createElement("canvas"); c.width = c.height = 64;
+                const g = c.getContext("2d"), r = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+                r.addColorStop(0, "rgba(255,214,190,.5)"); r.addColorStop(.5, "rgba(214,140,130,.22)"); r.addColorStop(1, "rgba(160,80,90,0)");
+                g.fillStyle = r; g.fillRect(0, 0, 64, 64); return c;
+            })();
+            const POSES = {
+                //      hip        lean       feet                near + far hand       head tilt, hands on ears
+                watch: { hip: [0, -49.6], lean: .01, f1: [7, 0], f2: [-6, 0], h1: [23, -76], h2: [-5, -47], head: -.36, ears: 0 },
+                light: { hip: [-3, -36], lean: .58, f1: [13, 0], f2: [-14, 0], h1: [31, -45], h2: [2, -38], head: .1, ears: 0 },
+                cover: { hip: [-2, -44], lean: .12, f1: [9, 0], f2: [-9, 0], h1: [10, -80], h2: [14, -80], head: .22, ears: 1 },
+                cheer: { hip: [0, -49.4], lean: -.05, f1: [9, 0], f2: [-9, 0], h1: [17, -108], h2: [-19, -106], head: -.4, ears: 0 }
+            };
+            const lab = document.createElement("canvas"), lg = lab.getContext("2d");
+            /* paints a figure on its own canvas, shades it for the night, then lets nearby lights fall on it */
+            function lit(ctx, x, y, s, res, b, shade, lights, paint) {
+                const k = s * res, w = Math.ceil((b[2] - b[0]) * k), h = Math.ceil((b[3] - b[1]) * k);
+                if (lab.width < w) lab.width = w;
+                if (lab.height < h) lab.height = h;
+                lg.setTransform(1, 0, 0, 1, 0, 0); lg.globalCompositeOperation = "source-over"; lg.globalAlpha = 1;
+                lg.clearRect(0, 0, lab.width, lab.height);
+                lg.setTransform(k, 0, 0, k, -b[0] * k, -b[1] * k);
+                paint(lg);
+                lg.globalAlpha = 1; lg.globalCompositeOperation = "source-atop";
+                lg.fillStyle = `rgba(30,5,17,${shade})`; lg.fillRect(b[0], b[1], b[2] - b[0], b[3] - b[1]);
+                for (const [lx, ly, r, a, rgb] of lights) {
+                    if (a <= 0) continue;
+                    const gr = lg.createRadialGradient(lx, ly, 0, lx, ly, r);
+                    gr.addColorStop(0, `rgba(${rgb},${a})`); gr.addColorStop(1, `rgba(${rgb},0)`);
+                    lg.fillStyle = gr; lg.fillRect(b[0], b[1], b[2] - b[0], b[3] - b[1]);
+                }
+                ctx.drawImage(lab, 0, 0, w, h, x + b[0] * s, y + b[1] * s, w / res, h / res);
+            }
+            const along = (o, a, l) => [o[0] + Math.sin(a) * l, o[1] - Math.cos(a) * l];
+            /* two-bone limb from a to b: returns the knee or elbow, and the end it can really reach */
+            function bend(a, b, l1, l2, side) {
+                const dx = b[0] - a[0], dy = b[1] - a[1], far = Math.hypot(dx, dy) || .01, d = clamp(far, 4, l1 + l2 - .05), base = Math.atan2(dy, dx);
+                const q = base + side * Math.acos(clamp((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), -1, 1));
+                return [[a[0] + Math.cos(q) * l1, a[1] + Math.sin(q) * l1], [a[0] + dx / far * d, a[1] + dy / far * d]];
+            }
+            function stroke(g, w, color, ...pts) {
+                g.strokeStyle = color; g.lineWidth = w; g.lineCap = g.lineJoin = "round";
+                g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.stroke();
+            }
+            function body(p) { // the points everything hangs on
+                const neck = along(p.hip, p.lean, 34), head = along(neck, p.lean * .6 + p.head, 12.5);
+                const ear = (h, dx) => [h[0] + (head[0] + dx - h[0]) * p.ears, h[1] + (head[1] + 1.5 - h[1]) * p.ears];
+                const sh = along(p.hip, p.lean, 30);
+                return { neck, head, sh, near: bend(sh, ear(p.h1, -1), 17, 16.5, p.ears > .5 ? -1 : 1), far: bend(sh, ear(p.h2, 5), 17, 16.5, p.h2[1] < -90 ? -1 : 1) };
+            }
+            function paintMan(g, p, T, wind) {
+                const { neck: N, head: C, sh: S, near, far } = body(p), H = p.hip;
+                const px = Math.cos(p.lean), py = Math.sin(p.lean), side = (o, d, up) => [o[0] + px * d + py * (up || 0), o[1] + py * d - px * (up || 0)];
+                const k1 = bend(H, [p.f1[0], p.f1[1] - 3], 24, 24.5, -1), k2 = bend(H, [p.f2[0], p.f2[1] - 3], 24, 24.5, -1);
+                const shoe = (f, c) => { g.fillStyle = c; g.beginPath(); g.moveTo(f[0] - 4.5, f[1]); g.quadraticCurveTo(f[0] - 5, f[1] - 5, f[0], f[1] - 5); g.quadraticCurveTo(f[0] + 9, f[1] - 4, f[0] + 9.5, f[1]); g.closePath(); g.fill(); };
+                // far side
+                stroke(g, 5.4, "#A9807A", S, far[0], far[1]);
+                g.fillStyle = "#8E5A3C"; g.beginPath(); g.arc(far[1][0], far[1][1], 2.9, 0, TAU); g.fill();
+                stroke(g, 6.4, "#4A1A2B", H, k2[0], k2[1]); shoe(p.f2, "#1A0810");
+                // muffler tails in the wind
+                const tail = (len, drop, w, c, ph) => {
+                    const a = side(N, -4, 0), e = [a[0] - len * wind, a[1] + drop + Math.sin(T * 6 + ph) * 4], m = [a[0] - len * wind * .5, a[1] + drop * .2 - 3 + Math.sin(T * 6 + ph + 1.4) * 4];
+                    g.strokeStyle = c; g.lineWidth = w; g.lineCap = "butt"; g.beginPath(); g.moveTo(a[0], a[1]); g.quadraticCurveTo(m[0], m[1], e[0], e[1]); g.stroke();
+                    g.lineWidth = 1; g.strokeStyle = "#C8173A"; // stripe near the end
+                    const q = .84, sx = (1 - q) ** 2 * a[0] + 2 * q * (1 - q) * m[0] + q * q * e[0], sy = (1 - q) ** 2 * a[1] + 2 * q * (1 - q) * m[1] + q * q * e[1];
+                    g.beginPath(); g.moveTo(sx, sy - w * .5); g.lineTo(sx, sy + w * .5); g.stroke();
+                };
+                tail(23, 11, 4.6, "#C67A2C", 0); tail(17, 17, 4.8, "#F2A541", 1.1);
+                // near leg
+                stroke(g, 7, "#6A2A3C", H, k1[0], k1[1]); shoe(p.f1, "#2A0E18");
+                // kurta
+                const hy = H[1] + 18, back = Math.max(Math.min(k1[0][0], k2[0][0]) - 5, H[0] - 15), front = Math.min(Math.max(k1[0][0], k2[0][0]) + 4, H[0] + 17);
+                const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+                const b2 = side(S, -9, 2), b3 = side(H, -8.5, 6), f3 = side(H, 8.5, 6), f2 = side(S, 8.5, 0);
+                const cloth = g.createLinearGradient(H[0] - 12, 0, H[0] + 12, 0);
+                cloth.addColorStop(0, "#D8AE98"); cloth.addColorStop(.55, "#FFF0DC"); cloth.addColorStop(1, "#FFE2C2");
+                g.fillStyle = cloth; g.beginPath();
+                g.moveTo(...side(N, -4, 0)); g.quadraticCurveTo(...b2, ...mid(b2, b3)); g.quadraticCurveTo(...b3, back, hy);
+                g.quadraticCurveTo((back + front) / 2, hy + 2.5, front, hy); g.quadraticCurveTo(...f3, ...mid(f3, f2)); g.quadraticCurveTo(...f2, ...side(N, 4, 0)); g.closePath(); g.fill();
+                stroke(g, 1.1, "#C8173A", [back + 1.2, hy - 2.4], [front - 1.2, hy - 2.4]);
+                // waistcoat
+                g.fillStyle = "#8E1730"; g.beginPath();
+                g.moveTo(...side(N, -4.5, 0)); g.quadraticCurveTo(...b2, ...mid(b2, b3)); g.lineTo(...side(H, -8.6, 3)); g.lineTo(...side(H, 8.2, 2)); g.lineTo(...mid(f3, f2)); g.quadraticCurveTo(...f2, ...side(N, 3.5, 0)); g.closePath(); g.fill();
+                stroke(g, .9, "#5C0D20", side(N, 3, -3), side(H, 5.5, 3));
+                g.fillStyle = "#FFD98A"; [8, 15, 22].forEach(u => { const o = side(H, 6.2 - u * .08, u); g.beginPath(); g.arc(o[0], o[1], .85, 0, TAU); g.fill(); });
+                // head: neck, face, beard, hair
+                stroke(g, 6, "#A9683F", N, C);
+                g.save(); g.translate(C[0], C[1]); g.rotate(p.lean * .6 + p.head);
+                g.fillStyle = "#CC8A5C"; g.beginPath(); g.ellipse(0, 0, 7.8, 9.2, 0, 0, TAU); g.fill();
+                g.beginPath(); g.moveTo(6.8, -2.6); g.quadraticCurveTo(10.6, 1, 7, 2.2); g.closePath(); g.fill(); // nose
+                g.fillStyle = "#241016"; // beard
+                g.beginPath(); g.moveTo(-2.6, .5); g.quadraticCurveTo(-1, 4.4, 3, 4); g.quadraticCurveTo(6, 3.1, 7.4, 4); g.quadraticCurveTo(7.4, 9, 2.8, 10.4); g.quadraticCurveTo(-3.6, 9.8, -4.8, 3); g.closePath(); g.fill();
+                stroke(g, .9, "#F5D6BC", [4.6, 5.5], [6.7, 5]); // smile
+                g.fillStyle = "#241016"; g.beginPath(); g.arc(4.4, -1.4, 1.05, 0, TAU); g.fill(); // eye
+                stroke(g, 1.1, "#241016", [2.7, -4.3], [6.2, -4.5]); // brow
+                g.beginPath(); g.moveTo(7.2, -5.2); g.quadraticCurveTo(9.4, -10, 4.6, -12.2); g.quadraticCurveTo(3, -14.6, -1.4, -12.6); g.quadraticCurveTo(-7, -13.4, -8.8, -7.4); g.quadraticCurveTo(-11, -1, -7, 5.4); g.quadraticCurveTo(-4.4, 5, -4, 1.2); g.quadraticCurveTo(-3.6, -3, -1, -4.6); g.quadraticCurveTo(3, -4.4, 7.2, -5.2); g.closePath(); g.fill();
+                g.fillStyle = "#B97749"; g.beginPath(); g.ellipse(-3, .6, 1.7, 2.5, 0, 0, TAU); g.fill(); // ear
+                g.restore();
+                // muffler round the neck
+                stroke(g, 6.4, "#F2A541", side(N, -4, 1), side(N, 4.6, .4));
+                stroke(g, 1, "#C8173A", side(N, 1.4, 3.6), side(N, 1.8, -2.6));
+                // near arm
+                stroke(g, 6.2, "#F6DEC6", S, near[0], near[1]);
+                g.fillStyle = "#CC8A5C"; g.beginPath(); g.arc(near[1][0], near[1][1], 3.2, 0, TAU); g.fill();
+            }
+            function paintShell(g, fuse) { // a cardboard mortar on its crate
+                const tube = g.createLinearGradient(-8, 0, 8, 0);
+                tube.addColorStop(0, "#7E0F2A"); tube.addColorStop(.4, "#F04848"); tube.addColorStop(1, "#8E1230");
+                g.fillStyle = tube; g.fillRect(-8, -40, 16, 26);
+                g.fillStyle = "#FFD98A"; g.fillRect(-8, -36, 16, 2.6); g.fillRect(-8, -20, 16, 2.6);
+                g.fillStyle = "#2A0A14"; g.beginPath(); g.ellipse(0, -40, 8, 2.2, 0, 0, TAU); g.fill();
+                g.fillStyle = "#6A1B2B"; g.fillRect(-20, -16, 40, 16);
+                g.strokeStyle = "#FFD98A"; g.lineWidth = 1; g.strokeRect(-19.2, -15.2, 38.4, 14.4);
+                g.fillStyle = "#FFE7B4"; g.font = '800 9px Unbounded, "Segoe UI", sans-serif'; g.textAlign = "center"; g.textBaseline = "middle";
+                g.fillText(String(YEAR), 0, -7.6);
+                if (fuse < 1) { g.strokeStyle = "#E8C9A0"; g.lineWidth = 1.3; g.beginPath(); for (let u = Math.max(fuse, 0); u <= 1.001; u += .1) { const q = fusePoint(u); u === Math.max(fuse, 0) ? g.moveTo(q[0], q[1]) : g.lineTo(q[0], q[1]); } g.stroke(); }
+            }
+            const fusePoint = u => { const v = 1 - u; return [v * v * -12 + 2 * u * v * -14 + u * u * -5, v * v * -31 + 2 * u * v * -45 + u * u * -41]; }; // 0 = loose end, 1 = in the tube
+            function spray(ctx, x, y, r, a) { // sparkler head
+                ctx.globalCompositeOperation = "lighter";
+                dot(ctx, sGold, x, y, r * 5.5, .34 * a); dot(ctx, sWhite, x, y, r * 1.1, a);
+                ctx.strokeStyle = "#FFE3A6"; ctx.lineCap = "round"; ctx.lineWidth = Math.max(.5, r * .055);
+                ctx.globalAlpha = a; ctx.beginPath();
+                for (let i = 0; i < 15; i++) { const q = rnd(0, TAU), n = r * rnd(.1, .4), f = r * rnd(.5, 1.25); ctx.moveTo(x + Math.cos(q) * n, y + Math.sin(q) * n); ctx.lineTo(x + Math.cos(q) * f, y + Math.sin(q) * f); }
+                ctx.stroke(); ctx.globalAlpha = 1; ctx.globalCompositeOperation = "source-over";
+            }
+            const man = (() => {
+                const now = JSON.parse(JSON.stringify(POSES.watch)), puffs = [];
+                let x = REST, act = "watch", t = 0, T = 0, fuse = -1, flash = 0, torch = 1, waiting = 0, boom = 0;
+                const go = a => { act = a; t = 0; };
+                function step() { // one foot is always planted while the body moves over it
+                    const foot = ph => { ph -= Math.floor(ph); if (ph < .6) return [18.6 - ph / .6 * 37.2, 0]; const u = (ph - .6) / .4; return [-18.6 + u * 37.2, -Math.sin(u * Math.PI) * 8]; };
+                    const c = x / STRIDE, sw = Math.sin(c * TAU);
+                    return { hip: [0, -47.4 + Math.cos(c * TAU * 2) * 1.1], lean: .1, f1: foot(c), f2: foot(c + .5), h1: [22, -62 + sw * 1.5], h2: [-2 + sw * 13, -45 + Math.abs(sw) * -3], head: 0, ears: 0 };
+                }
+                function ease(to, k, kf) {
+                    for (const q in now) {
+                        const r = q[0] === "f" ? kf : k;
+                        if (Array.isArray(now[q])) for (let i = 0; i < 2; i++) now[q][i] += (to[q][i] - now[q][i]) * r; else now[q] += (to[q] - now[q]) * r;
+                    }
+                }
+                const api = {
+                    hold: false, // keeps the fuse burning until the page is ready
+                    onfire: null,
+                    enter() { x = LIGHT - 178; go("enter"); Object.assign(now, JSON.parse(JSON.stringify(step()))); },
+                    light() { if (waiting < 3) waiting++; },
+                    cheer() { if (act === "watch") go("cheer"); },
+                    calm() { x = REST; fuse = -1; waiting = 0; go("cheer"); },
+                    get idle() { return act === "watch" && !waiting; },
+                    update(dt) {
+                        t += dt; T += dt;
+                        let to = POSES.watch, quick = false;
+                        if (act === "enter" || act === "go") { x = Math.min(x + (act === "go" ? 138 : 126) * dt, LIGHT); to = step(); quick = true; if (x >= LIGHT) go("light"); }
+                        else if (act === "light") { to = POSES.light; if (t > .4 && fuse < 0) fuse = 0; if (t > .54) go("back"); }
+                        else if (act === "back") { x = Math.max(x - 125 * dt, REST); to = step(); quick = true; to.lean = -.05; if (t > .16) { to.ears = 1; to.h1 = POSES.cover.h1; to.h2 = POSES.cover.h2; } if (x <= REST) go("wait"); }
+                        else if (act === "wait") { to = POSES.cover; if (fuse < 0 && t > boom) go("cheer"); }
+                        else if (act === "cheer") { const j = Math.max(0, Math.sin(t * 9)) * 7; to = JSON.parse(JSON.stringify(POSES.cheer)); to.hip[1] -= j; to.f1[1] -= j; to.f2[1] -= j; to.h1[0] += Math.sin(t * 13) * 5; to.h2[0] += Math.sin(t * 13 + 1) * 5; if (t > 1.75) go("watch"); }
+                        else { to = JSON.parse(JSON.stringify(POSES.watch)); to.h1[0] += Math.sin(T * 1.6) * 3; to.h1[1] += Math.sin(T * 2.3) * 2.5; to.hip[1] += Math.sin(T * 2) * .35; if (waiting) { waiting--; go("go"); } }
+                        ease(to, 1 - Math.exp(-dt * 13), 1 - Math.exp(-dt * (quick ? 42 : 15)));
+                        torch += (now.ears > .25 || (act === "back" && t > .06) ? -torch : 1 - torch) * (1 - Math.exp(-dt * 22));
+                        flash = Math.max(0, flash - dt * 3.2);
+                        if (fuse >= 0) {
+                            fuse += dt / .95;
+                            if (api.hold && fuse > .86) fuse = .86;
+                            if (fuse >= 1) {
+                                fuse = -1; flash = 1; boom = t + .32;
+                                for (let i = 0; i < 12; i++) puffs.push({ x: rnd(-6, 6), y: -42, vx: rnd(-24, 24), vy: rnd(-46, -8), r: rnd(9, 20), t: 0, life: rnd(1, 2) });
+                                api.onfire && api.onfire();
+                            }
+                        }
+                        for (let i = puffs.length - 1; i >= 0; i--) { const q = puffs[i]; q.t += dt; if (q.t > q.life) { puffs.splice(i, 1); continue; } q.x += q.vx * dt; q.y += q.vy * dt; q.vx *= 1 - dt; q.vy *= 1 - dt * .8; }
+                    },
+                    /* cx, gy: foot of the crate; s: px per unit; res: device px per px; shade: 0 day, 1 night */
+                    draw(ctx, cx, gy, s, res, shade) {
+                        const { near } = body(now), hand = near[1], aim = act === "light" ? 2.35 : now.ears > .3 ? 1.6 : .55;
+                        const tip = along(hand, aim, 13), mx = cx + x * s, glow = torch * rnd(.8, 1), f = fuse >= 0 ? fusePoint(Math.min(fuse, 1)) : null;
+                        ctx.globalAlpha = .45; ctx.fillStyle = "#0A0206";
+                        [[mx, 17], [cx, 25]].forEach(([ex, r]) => { ctx.beginPath(); ctx.ellipse(ex, gy + .8, r * s, 2.6 * s, 0, 0, TAU); ctx.fill(); });
+                        ctx.globalAlpha = 1;
+                        const lamp = [-110, -112, 190, .16, "255,170,90"];
+                        lit(ctx, cx, gy, s, res, [-26, -52, 26, 2], shade, [
+                            [x + tip[0], tip[1], 62, .42 * glow, "255,196,110"], f ? [f[0], f[1], 40, .7, "255,210,130"] : [0, 0, 1, 0, ""], [0, -44, 60, flash * .9, "255,240,205"]
+                        ], g => paintShell(g, fuse < 0 ? 0 : fuse));
+                        lit(ctx, mx, gy, s, res, [-46, -124, 44, 3], shade, [
+                            lamp, [tip[0], tip[1], 56, .46 * glow, "255,206,130"], f ? [f[0] - x, f[1], 60, .3, "255,200,120"] : [0, 0, 1, 0, ""], [-x, -44, 160, flash * .8, "255,232,190"]
+                        ], g => paintMan(g, now, T, act === "back" ? .75 : act === "enter" || act === "go" ? 1.15 : .9));
+                        for (const q of puffs) { ctx.globalAlpha = .8 * (1 - q.t / q.life); const d = q.r * (1 + q.t * 1.5) * 2 * s; ctx.drawImage(sSmoke, cx + q.x * s - d / 2, gy + q.y * s - d / 2, d, d); }
+                        ctx.globalAlpha = 1;
+                        if (torch > .04) { stroke(ctx, .9 * s, "#B08A6A", [mx + hand[0] * s, gy + hand[1] * s], [mx + tip[0] * s, gy + tip[1] * s]); spray(ctx, mx + tip[0] * s, gy + tip[1] * s, 13 * s, torch); }
+                        if (f) spray(ctx, cx + f[0] * s, gy + f[1] * s, 9 * s, 1);
+                        if (flash > 0) { ctx.globalCompositeOperation = "lighter"; dot(ctx, sWhite, cx, gy - 44 * s, 120 * s * flash, flash); dot(ctx, sGold, cx, gy - 50 * s, 260 * s, flash * .5); ctx.globalAlpha = 1; ctx.globalCompositeOperation = "source-over"; }
+                    }
+                };
+                return api;
+            })();
+            /* the stone steps (ghat) he stands on, with a street lamp */
+            function drawGhat(ctx, cx, gy, s, deep, left) {
+                const end = cx + 58 * s, st = 15 * s, dn = 9 * s;
+                const stone = ctx.createLinearGradient(0, gy, 0, gy + 46 * s);
+                stone.addColorStop(0, "#4A1626"); stone.addColorStop(.16, "#2C0C18"); stone.addColorStop(1, "#16060E");
+                ctx.fillStyle = stone; ctx.beginPath(); ctx.moveTo(left, gy);
+                for (let i = 0; i < 5; i++) { ctx.lineTo(end + i * st, gy + i * dn); ctx.lineTo(end + i * st, gy + (i + 1) * dn); }
+                ctx.lineTo(end + 4 * st, gy + deep); ctx.lineTo(left, gy + deep); ctx.closePath(); ctx.fill();
+                ctx.strokeStyle = "#FF9A6A"; ctx.lineWidth = Math.max(.8, 1.1 * s); ctx.globalAlpha = .6; ctx.beginPath(); ctx.moveTo(left, gy); ctx.lineTo(end, gy);
+                for (let i = 1; i < 5; i++) { ctx.moveTo(end + (i - 1) * st, gy + i * dn); ctx.lineTo(end + i * st, gy + i * dn); }
+                ctx.stroke();
+                ctx.strokeStyle = "#0E0308"; ctx.globalAlpha = .55; ctx.beginPath();
+                for (let r = 0; r < 4; r++) {
+                    const y = gy + (r + 1) * 11 * s;
+                    ctx.moveTo(left, y); ctx.lineTo(end - 3 * s, y);
+                    for (let x = end - (r % 2 ? 22 : 40) * s; x > left && x > end - 900 * s; x -= 40 * s) { ctx.moveTo(x, y - 11 * s); ctx.lineTo(x, y); }
+                }
+                ctx.stroke(); ctx.globalAlpha = 1;
+                const lx = cx - 214 * s, top = gy - 118 * s;
+                stroke(ctx, 2.6 * s, "#3A1220", [lx, gy], [lx, top + 10 * s]); stroke(ctx, 6 * s, "#3A1220", [lx, gy - 3 * s], [lx, gy - 9 * s]);
+                ctx.fillStyle = "#FFE3A6"; ctx.beginPath(); ctx.moveTo(lx - 5 * s, top); ctx.lineTo(lx + 5 * s, top); ctx.lineTo(lx + 3.4 * s, top + 11 * s); ctx.lineTo(lx - 3.4 * s, top + 11 * s); ctx.closePath(); ctx.fill();
+                stroke(ctx, 1.8 * s, "#3A1220", [lx - 6.5 * s, top], [lx, top - 5 * s], [lx + 6.5 * s, top]);
+                ctx.globalCompositeOperation = "lighter"; dot(ctx, sGold, lx, top + 6 * s, 100 * s, .4); ctx.globalAlpha = 1; ctx.globalCompositeOperation = "source-over";
+            }
+            const crewSpot = (W, H) => ({ cx: Math.round(W * .365), gy: H - 27, s: clamp(W / 1700, .74, .98) });
+
+            /* ---------- Opening: his shell bursts and the page appears through it ---------- */
+            let opened = reduce, pageReady = false;
+            function opening() {
+                const cv = document.createElement("canvas"), skip = document.createElement("button"), g = cv.getContext("2d");
+                cv.id = "nyIntro"; cv.setAttribute("aria-hidden", "true");
+                skip.id = "nySkip"; skip.type = "button"; skip.textContent = "Skip intro";
+                document.body.append(cv, skip);
+                document.documentElement.classList.add("ny-wait"); // no scrolling until the burst
+                const back = document.createElement("canvas"), bg = back.getContext("2d"), sparks = Show();
+                const nav = (performance.getEntriesByType("navigation")[0] || {}).type;
+                // the full scene plays on a visit or a refresh; coming back from another page of the site just bursts open
+                const short = document.hidden || nav === "back_forward" || (nav !== "reload" && (location.hash.length > 1 || (document.referrer && new URL(document.referrer).origin === location.origin)));
+                let w = 0, h = 0, d = 1, shoreY = 0, spot = null, z0 = 2.4, clock = 0, last = 0, fired = -1, burst = -1, from = null, wanted = short, raf = 0;
+                const rays = Array.from({ length: 34 }, (_, i) => ({ a: (i + rnd(-.3, .3)) / 34 * TAU, l: rnd(.62, 1), w: rnd(.7, 1.3) }));
+                function fit() {
+                    w = cv.clientWidth; h = cv.clientHeight; d = Math.min(devicePixelRatio || 1, w > 1700 ? 1.25 : 2);
+                    cv.width = w * d; cv.height = h * d;
+                    const wide = w >= 1000, tall = wide ? hero.offsetHeight : h; // wide: exactly where he stands in the home scene
+                    const wet = parseFloat(getComputedStyle(hero).getPropertyValue("--water")) || 110;
+                    spot = wide ? crewSpot(w, tall) : { cx: w * .56, gy: h * .8, s: .84 };
+                    shoreY = wide ? tall - wet : spot.gy - 74; z0 = wide ? 2.5 : clamp(w / 185, 1.9, 2.5);
+                    back.width = w * d; back.height = shoreY * d; bg.setTransform(d, 0, 0, d, 0, 0);
+                    drawCity(bg, w, shoreY, true);
+                    wide ? heroBridge(bg, w, shoreY) : drawBridge(bg, w, shoreY, w / 2, w * 1.2);
+                }
+                const target = () => [w * .5, h * (w >= 1000 ? .38 : .34)];
+                function open() {
+                    if (burst >= 0) return;
+                    if (!pageReady) { wanted = true; return; }
+                    burst = 0; opened = true;
+                    const [x, y] = target(), r = Math.hypot(w, h);
+                    [["peony", .34], ["ring", .23], ["willow", .3], ["peony", .16]].forEach(([k, q]) => sparks.burst(x, y, r * q, k, 0));
+                    document.documentElement.classList.remove("ny-wait"); skip.remove(); cv.style.pointerEvents = "none";
+                    if (fired < 0) man.calm();
+                    setTimeout(() => celebrate(7), 500);
+                }
+                man.onfire = () => { fired = clock; from = [spot.cx, spot.gy - 42 * spot.s]; };
+                const quad = q => 1 - (1 - q) * (1 - q), inOut = q => q < .5 ? 4 * q * q * q : 1 - Math.pow(-2 * q + 2, 3) / 2;
+                /* the burst cuts the night open: streaks first, then the whole circle */
+                function cut(k, bx, by) {
+                    const R = Math.hypot(w, h) * .62, ray = 1 - Math.pow(1 - clamp(k / .8, 0, 1), 3), core = inOut(clamp((k - .06) / 1.05, 0, 1));
+                    g.globalCompositeOperation = "destination-out"; g.fillStyle = "#000"; g.beginPath();
+                    for (const r of rays) {
+                        const L = R * ray * r.l, hw = (5 + R * .034 * ray) * r.w, ca = Math.cos(r.a), sa = Math.sin(r.a);
+                        g.moveTo(bx, by); g.lineTo(bx + ca * L - sa * hw, by + sa * L + ca * hw); g.arc(bx + ca * L, by + sa * L, hw, r.a + Math.PI / 2, r.a - Math.PI / 2, true); g.closePath();
+                    }
+                    g.fill();
+                    const cr = 30 + R * 1.12 * core, soft = g.createRadialGradient(bx, by, 0, bx, by, cr);
+                    soft.addColorStop(0, "#000"); soft.addColorStop(.88, "#000"); soft.addColorStop(1, "rgba(0,0,0,0)");
+                    g.fillStyle = soft; g.beginPath(); g.arc(bx, by, cr, 0, TAU); g.fill();
+                    g.globalCompositeOperation = "lighter";
+                    for (const [lw, a, col] of [[26, .16, "#FF5A46"], [9, .32, "#FFB35C"], [2.4, .95, "#FFF1CC"]]) { g.globalAlpha = a * (1 - core); g.lineWidth = lw; g.strokeStyle = col; g.beginPath(); g.arc(bx, by, cr * .94, 0, TAU); g.stroke(); }
+                    for (const r of rays) dot(g, sGold, bx + Math.cos(r.a) * R * ray * r.l, by + Math.sin(r.a) * R * ray * r.l, 26, 1 - ray);
+                }
+                function blaze(k, bx, by) {
+                    const f = 1 - k / .3, v = g.createRadialGradient(bx, by, 0, bx, by, Math.max(w, h) * .8); v.addColorStop(0, `rgba(255,250,235,${f * .95})`); v.addColorStop(.35, `rgba(255,190,120,${f * .5})`); v.addColorStop(1, "rgba(255,90,70,0)"); g.fillStyle = v; g.fillRect(0, 0, w, h);
+                }
+                function frame(now) {
+                    const dt = Math.min((now - last) / 1000, .05); last = now; clock += dt;
+                    man.hold = !pageReady;
+                    if (wanted && pageReady && burst < 0 && clock > .25) open();
+                    man.update(dt);
+                    const fly = fired < 0 ? 0 : clamp((clock - fired) / .88, 0, 1);
+                    if (fly >= 1 && burst < 0) open();
+                    if (burst >= 0) burst += dt;
+                    const [bx, by] = target(), cover = burst < 1.25;
+                    g.setTransform(d, 0, 0, d, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
+                    g.clearRect(0, 0, w, h);
+                    if (cover) {
+                        // camera: close on him, then pulls back as the shell climbs
+                        const c = short ? 1 : inOut(clamp((clock - (fired < 0 ? 1e9 : fired) + .04) / .88, 0, 1)), z = Math.pow(z0 * (1 + Math.min(clock, 3) * .03), 1 - c);
+                        const m = (z - 1) / (z0 - 1), ox = (w * .5 - (spot.cx - 62 * spot.s) * z0) * m, oy = (h * .63 - (spot.gy - 46 * spot.s) * z0) * m;
+                        g.setTransform(d * z, 0, 0, d * z, d * ox, d * oy);
+                        const night = g.createLinearGradient(0, shoreY - 620, 0, shoreY);
+                        night.addColorStop(0, "#070206"); night.addColorStop(.55, "#17060F"); night.addColorStop(1, "#4A1322");
+                        g.fillStyle = night; g.fillRect(-w, -h, w * 3, shoreY + h);
+                        g.globalAlpha = .62; g.drawImage(back, 0, 0, w, shoreY); g.globalAlpha = 1;
+                        g.fillStyle = "#16060E"; g.fillRect(-w, shoreY, w * 3, h * 2);
+                        g.save(); g.translate(0, shoreY * 1.5); g.scale(1, -.5); g.globalAlpha = .2; g.drawImage(back, 0, 0, w, shoreY); g.restore(); // river
+                        drawGhat(g, spot.cx, spot.gy, spot.s, h, -w);
+                        man.draw(g, spot.cx, spot.gy, spot.s, d * z, .5);
+                        if (fired >= 0 && burst < 0) { // the climbing shell
+                            const at = q => { q = clamp(q, 0, 1); const e = quad(q); return [from[0] + (bx - from[0]) * e + Math.sin(q * 9) * 3, from[1] + (by - from[1]) * e]; };
+                            g.globalCompositeOperation = "lighter";
+                            g.strokeStyle = "#FFC878"; g.lineCap = "round";
+                            for (let i = 30; i > 0; i--) { const p = at(fly - i * .012), q = at(fly - (i - 1) * .012), a = 1 - i / 31; g.globalAlpha = a * a * .9; g.lineWidth = (.6 + a * 3.4) / Math.sqrt(z); g.beginPath(); g.moveTo(p[0], p[1]); g.lineTo(q[0], q[1]); g.stroke(); if (i % 3 === 0) dot(g, sGold, q[0] + rnd(-5, 5) * (1 - a), q[1] + rnd(0, 6) * (1 - a), 7 / Math.sqrt(z), a * .8); }
+                            const tip = at(fly); dot(g, sGold, tip[0], tip[1], 34 / Math.sqrt(z), .6); dot(g, sWhite, tip[0], tip[1], 15 / Math.sqrt(z), 1);
+                            g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
+                        }
+                        g.setTransform(d, 0, 0, d, 0, 0);
+                        if (clock < .5 && !short) { g.fillStyle = `rgba(7,2,6,${1 - clock / .5})`; g.fillRect(0, 0, w, h); }
+                        if (burst >= 0) cut(burst, bx, by);
+                    }
+                    if (burst >= 0) {
+                        sparks.draw(g, dt);
+                        if (burst < .3) blaze(burst, bx, by);
+                        if (burst > 3) { cleanup(); return; }
+                    }
+                    raf = requestAnimationFrame(frame);
+                }
+                const hurry = e => { if (e.type === "keydown" && /^(Shift|Control|Alt|Meta)$/.test(e.key)) return; open(); };
+                const events = ["pointerdown", "keydown", "wheel", "touchmove"];
+                events.forEach(n => addEventListener(n, hurry, { passive: true }));
+                addEventListener("resize", fit);
+                function cleanup() {
+                    cancelAnimationFrame(raf); cv.remove(); introRuns = false; removeEventListener("resize", fit);
+                    events.forEach(n => removeEventListener(n, hurry)); man.onfire = heroShell;
+                }
+                fit(); short ? man.calm() : man.enter();
+                byId("loader").style.display = "none"; // the scene covers the page from here
+                // never keep anybody waiting: a hidden tab or a slow device opens by itself
+                setTimeout(() => { if (burst < 0) { open(); if (document.hidden) cleanup(); } }, 9000);
+                // rehearse the burst once while the screen is still black, so the graphics card is ready when it counts
+                const trial = Show(); trial.burst(w / 2, h / 2, 300, "peony", .4); trial.burst(w / 2, h / 2, 300, "ring", .4);
+                g.setTransform(d, 0, 0, d, 0, 0); cut(.3, w / 2, h / 2); trial.draw(g, .01); blaze(.1, w / 2, h / 2);
+                g.globalAlpha = 1; g.globalCompositeOperation = "source-over"; g.fillStyle = "#070206"; g.fillRect(0, 0, w, h);
+                last = performance.now(); raf = requestAnimationFrame(frame);
+            }
+            let introRuns = !reduce;
+            const heroShell = () => { const c = crewSpot(W, H); show.launch(rnd(W * .52, W * .86), shore * rnd(.2, .36), spread() * 1.7, c.gy - 42 * c.s, c.cx); };
+
+            /* ---------- Compose: sky objects first, then their reflection in the river ---------- */
+            function render(dt, T) {
+                sc.clearRect(0, 0, W, shore);
+                show.draw(sc, dt);
+                heroLanterns(sc, W, shore, dt, T, 0);
+                sc.drawImage(still, 0, 0, W, shore);
+                swarm.draw(sc, T);
+                if (!reduce) drawCars(sc, dt, W, bridge.deck, cars);
+
+                out.clearRect(0, 0, W, H);
+                out.drawImage(scene, 0, 0, W, shore);
+                out.fillStyle = waterFill; out.fillRect(0, shore, W, water);
+                const strip = 3, squash = 2.1;
+                for (let y = 0; y < water; y += strip) {
+                    const src = shore - (y + strip) * squash;
+                    if (src < 0) break;
+                    out.globalAlpha = .62 * Math.pow(1 - y / water, 1.3);
+                    const dx = Math.sin(y * .34 + T * 2.1) * (.6 + y * .05) + Math.sin(y * .11 - T * 1.3) * y * .03;
+                    out.drawImage(scene, 0, src * dpr, W * dpr, strip * squash * dpr, dx, shore + y, W, strip);
+                }
+                out.globalAlpha = 1;
+                if (W >= 1000) {
+                    const c = crewSpot(W, H);
+                    drawGhat(out, c.cx, c.gy, c.s, H - c.gy, -10);
+                    if (!introRuns && !reduce) man.update(dt);
+                    man.draw(out, c.cx, c.gy, c.s, dpr, .2);
+                }
+                drawGlints(out, dt);
+            }
+
+            const spread = () => clamp(W * .1, 62, 150);
+            function autoLaunch() {
+                if (!box) return;
+                const wide = W >= 900;
+                const x = wide ? rnd(W * .5, W * .97) : rnd(W * .1, W * .9);
+                const y = wide ? rnd(shore * .14, shore * .5) : rnd(80, box.y + box.h);
+                show.launch(x, y, spread() * rnd(.7, 1.15), shore - 10);
+            }
+            function celebrate(n) {
+                if (reduce) return;
+                for (let i = 0; i < (n || 14); i++) setTimeout(autoLaunch, i * 260);
+            }
+
+            function layout() {
+                const r = hero.getBoundingClientRect(), s = stage.getBoundingClientRect();
+                W = Math.round(r.width); H = Math.round(r.height);
+                if (!W || !H) return;
+                water = parseFloat(getComputedStyle(hero).getPropertyValue("--water")) || 110;
+                shore = H - water;
+                dpr = Math.min(devicePixelRatio || 1, W < 900 ? 1.5 : 2);
+                box = { x: s.left - r.left, y: s.top - r.top, w: s.width, h: s.height };
+                [[sky, out, H], [scene, sc, shore], [still, st, shore]].forEach(([c, g, h]) => {
+                    c.width = Math.round(W * dpr); c.height = Math.round(h * dpr); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+                });
+                waterFill = out.createLinearGradient(0, shore, 0, H);
+                waterFill.addColorStop(0, "#7E2430"); waterFill.addColorStop(.12, "#3A0D1C"); waterFill.addColorStop(.5, "#200811"); waterFill.addColorStop(1, "#0E0409");
+                drawCity(st, W, shore, true); bridge = heroBridge(st, W, shore);
+                shapes = new Map();
+                if (reduce) {
+                    swarm.clear(); form(String(YEAR), 0, 1);
+                    const quiet = Show();
+                    [[.62, .2, "peony"], [.93, .3, "willow"], [.8, .12, "ring"]].forEach(([x, y, k]) => quiet.burst(W * x, shore * y, spread(), k, .7));
+                    show.draw = ctx => quiet.draw(ctx, 0);
+                    render(0, 0);
+                } else if (swarm.size()) { swarm.clear(); holdUntil = 0; fi = 0; }
+            }
+
+            /* wait for the display font so the drones trace the right letters */
+            const font = document.fonts ? document.fonts.load("800 100px Unbounded", "2027").catch(() => { }) : Promise.resolve();
+            Promise.race([font, new Promise(r => setTimeout(r, 2500))]).then(() => {
+                layout();
+                let queued = 0;
+                new ResizeObserver(() => {
+                    clearTimeout(queued);
+                    queued = setTimeout(() => {
+                        const r = hero.getBoundingClientRect(), s = stage.getBoundingClientRect();
+                        if (Math.round(r.width) !== W || Math.round(r.height) !== H || Math.abs(s.top - r.top - box.y) > 1) layout();
+                    }, 120);
+                }).observe(hero);
+                footerWord();
+                if (reduce) return;
+                shapes.set(FORMATIONS[0][0], sample(FORMATIONS[0][0], box)); render(0, 0); // ready before the opening scene lifts
+                let next = 0, turn = 0;
+                animate(sky, (dt, T) => {
+                    if (!opened) return; // still behind the opening scene
+                    if (!turn) { next = T + 2.4; turn = T + 9; }
+                    if (T > next) { autoLaunch(); next = T + rnd(.9, 2.1); }
+                    if (T > turn) { if (W >= 1000 && man.idle) man.light(); turn = T + rnd(10, 15); }
+                    direct(T); render(dt, T);
+                });
+            });
+
+            /* ---------- Light your own: click the sky or use the button ---------- */
+            byId("nyFire").addEventListener("click", () => {
+                if (!reduce) { autoLaunch(); if (W >= 1000) man.light(); return; }
+                if (!box) return;
+                const q = Show(); q.burst(W * rnd(.55, .95), shore * rnd(.15, .4), spread(), "peony", .7);
+                show.draw = ctx => q.draw(ctx, 0); render(0, 0);
+            });
+            if (!reduce) document.addEventListener("click", e => {
+                if (e.target.closest("a, button, input, textarea, label, .ny-card, .glass")) return;
+                if (!hero.contains(e.target)) { airShow.launch(e.clientX, Math.min(e.clientY, ashore * .8), clamp(aw * .1, 62, 150), ashore - 10); return; }
+                const r = hero.getBoundingClientRect();
+                const c = crewSpot(W, H);
+                if (W >= 1000 && Math.abs(e.clientX - r.left - c.cx + 50) < 90 && e.clientY - r.top > c.gy - 100) { man.light(); return; } // tap him or his shell
+                show.launch(e.clientX - r.left, Math.min(e.clientY - r.top, shore * .8), spread() * 1.15, shore - 10);
+            });
+            if (fine && !reduce) hero.addEventListener("pointermove", e => {
+                if (glints.length > 90) return;
+                const r = hero.getBoundingClientRect();
+                for (let i = 0; i < 2; i++) {
+                    const a = rnd(0, TAU), v = rnd(20, 110);
+                    glints.push({ x: e.clientX - r.left, y: e.clientY - r.top, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 30, t: 0, life: rnd(.25, .6) });
+                }
+            }, { passive: true });
+
+            /* =================================================================
+               COUNTDOWN (visitor's own time zone)
+            ================================================================= */
+            const label = byId("nyLabel"), clockEl = byId("nyClock"), yearEl = byId("nyYear");
+            const cells = {};
+            clockEl.querySelectorAll("[data-u]").forEach(c => { c.querySelector("b").innerHTML = "<span>0</span><span>0</span>"; cells[c.dataset.u] = c; });
+            function setCell(u, n) {
+                const txt = String(n).padStart(2, "0"), spans = cells[u].querySelectorAll("span");
+                [...txt].slice(-2).forEach((ch, i) => {
+                    if (spans[i].textContent === ch) return;
+                    spans[i].textContent = ch;
+                    if (!reduce && spans[i].animate) spans[i].animate([{ transform: "translateY(-45%)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 320, easing: "cubic-bezier(.16,1,.3,1)" });
+                });
+            }
+            function newYear() {
+                const now = new Date(), y = now.getFullYear();
+                const day = Math.round((new Date(y, now.getMonth(), now.getDate()) - new Date(y, 0, 1)) / 864e5) + 1;
+                const total = new Date(y, 1, 29).getMonth() === 1 ? 366 : 365;
+                label.textContent = "Happy New Year " + y;
+                clockEl.hidden = true; yearEl.hidden = false;
+                byId("nyDay").textContent = "Day " + day; byId("nyTotal").textContent = total;
+                yearEl.querySelector(".bar i").style.setProperty("--w", day / total * 100 + "%");
+            }
+            let counting = false;
+            (function tick() {
+                const left = midnight - Date.now();
+                if (left <= 0) {
+                    newYear();
+                    if (counting) { holdUntil = 0; fi = 0; celebrate(22); man.cheer(); }
+                    return;
+                }
+                counting = true;
+                const s = Math.ceil(left / 1000), days = Math.floor(s / 86400);
+                cells.d.hidden = days === 0;
+                setCell("d", days); setCell("h", Math.floor(s / 3600) % 24); setCell("m", Math.floor(s / 60) % 60); setCell("s", s % 60);
+                setTimeout(tick, left % 1000 + 15);
+            })();
+
+            /* =================================================================
+               FULL PAGE — city, lanterns and fireworks behind every section
+            ================================================================= */
+            const air = byId("nyAir"), ax = air.getContext("2d"), airShow = Show();
+            const town = document.createElement("canvas"), tg = town.getContext("2d"), TOWN = 236;
+            const fuse = byId("nyFuse"), burnt = fuse.querySelector("i"), ember = fuse.querySelector("b");
+            const contact = byId("contact"), airCars = traffic();
+            let aw = 0, ah = 0, ashore = 0, airDeck = 0, burn = 0, river = null, party = false, finished = false, lastY = scrollY, drift = 0;
+            const airLanterns = Lanterns(innerWidth < 900 ? 7 : 14, 0, innerWidth >= 1200, innerWidth >= 1200 ? 1 : .55);
+
+            function fitAir() {
+                const w = air.clientWidth, h = air.clientHeight;
+                if (!w || (w === aw && h === ah)) return;
+                aw = w; ah = h; ashore = ah - (aw < 900 ? 154 : 66);
+                const d = Math.min(devicePixelRatio || 1, 1.5);
+                air.width = aw * d; air.height = ah * d; ax.setTransform(d, 0, 0, d, 0, 0);
+                town.width = aw * d; town.height = TOWN * d; tg.setTransform(d, 0, 0, d, 0, 0);
+                river = ax.createLinearGradient(0, ashore, 0, ah);
+                river.addColorStop(0, "#571626"); river.addColorStop(.25, "#2E0A17"); river.addColorStop(1, "#12050B");
+                drawCity(tg, aw, TOWN, false);
+                airDeck = ashore - TOWN + drawBridge(tg, aw, TOWN, aw / 2, aw < 700 ? aw * 1.2 : Math.min(aw * .86, 1250)).deck;
+                if (reduce) paintAir(0, 0);
+            }
+            function paintAir(dt, T) {
+                ax.clearRect(0, 0, aw, ah);
+                // on phones text fills the width, so the bursts stay softer until the end of the page
+                airShow.draw(ax, dt, aw < 900 && burn < .9 ? .55 : 1);
+                airLanterns(ax, aw, ashore, dt, T, clamp(drift, -60, 60) * .22);
+                drift = 0;
+                // the skyline is dim behind the content and lights up fully at the end of the page
+                ax.globalAlpha = .42 + .58 * clamp((burn - .86) / .12, 0, 1);
+                ax.drawImage(town, 0, ashore - TOWN, aw, TOWN);
+                const glow = ax.globalAlpha, d = town.height / TOWN;
+                ax.globalAlpha = 1;
+                if (!reduce) drawCars(ax, dt, aw, airDeck, airCars);
+                // river with a rippling reflection
+                ax.fillStyle = river; ax.fillRect(0, ashore, aw, ah - ashore);
+                for (let y = 0; y < Math.min(ah - ashore, 76); y += 4) {
+                    ax.globalAlpha = glow * .6 * (1 - y / 76);
+                    ax.drawImage(town, 0, (TOWN - (y + 4) * 2.6) * d, aw * d, 10.4 * d, Math.sin(y * .3 + T * 1.9) * (1 + y * .06), ashore + y, aw, 4);
+                }
+                ax.globalAlpha = 1;
+            }
+            const airLaunch = (x, y, s) => airShow.launch(x, y, s || clamp(aw * .09, 54, 135) * rnd(.7, 1.15), ashore - 10);
+            function finale(n) { if (!reduce) for (let i = 0; i < n; i++) setTimeout(() => airLaunch(rnd(aw * .06, aw * .94), rnd(ah * .1, ah * .5)), i * 210); }
+
+            function onScroll() {
+                const max = document.documentElement.scrollHeight - innerHeight;
+                burn = max > 0 ? clamp(scrollY / max, 0, 1) : 0;
+                drift += scrollY - lastY; lastY = scrollY;
+                burnt.style.transform = `scaleX(${burn})`;
+                ember.style.transform = `translateX(${burn * innerWidth}px)`;
+                party = contact.getBoundingClientRect().top < innerHeight * .7;
+                if (burn > .985 && !finished) { finished = true; finale(12); } // the fuse has reached the end
+                else if (burn < .8) finished = false;
+            }
+            fitAir(); onScroll();
+            addEventListener("resize", () => { fitAir(); onScroll(); });
+            let queuedScroll = false;
+            addEventListener("scroll", () => {
+                if (queuedScroll) return; queuedScroll = true;
+                requestAnimationFrame(() => { queuedScroll = false; onScroll(); if (reduce) paintAir(0, 0); });
+            }, { passive: true });
+            if (!reduce) {
+                let next = 1;
+                animate(air, (dt, T) => {
+                    if (!opened || scrollY + innerHeight <= H) { drift = 0; return; } // the home scene covers everything
+                    if (T > next) { airLaunch(rnd(aw * .04, aw * .96), rnd(ah * .1, ah * .46)); next = T + (party ? rnd(.8, 1.7) : rnd(2.2, 4.4)); }
+                    paintAir(dt, T);
+                });
+            }
+
+            /* ---------- Decorations added to the existing markup ---------- */
+            document.querySelectorAll(".sec-top, .hs-head").forEach(top => {
+                const t = document.createElement("div");
+                t.className = "ny-truss rv"; t.setAttribute("aria-hidden", "true"); t.innerHTML = "<span><i></i><i></i></span>";
+                top.after(t);
+            });
+            document.querySelectorAll(".tile:not(.t-photo), .sk-panel, .xp-row, .pj, .sv, .why-item, .edu, .form, .ct-mail, .ct-row, .ny-count").forEach(c => {
+                const b = document.createElement("span");
+                b.className = "ny-beam"; b.setAttribute("aria-hidden", "true");
+                c.classList.add("ny-card"); c.append(b);
+            });
+            document.querySelectorAll(".t-neon, .form, .ny-count").forEach(c => c.classList.add("ny-lit"));
+            document.querySelectorAll(".sv").forEach(c => c.classList.add("rv"));
+            if (fine) document.addEventListener("pointermove", e => {
+                const c = e.target.closest && e.target.closest(".ny-card");
+                if (!c) return;
+                const r = c.getBoundingClientRect();
+                c.style.setProperty("--mx", e.clientX - r.left + "px"); c.style.setProperty("--my", e.clientY - r.top + "px");
+            }, { passive: true });
+
+            /* work: on wide screens the panel you point at, tab to or tap opens and the others fold */
+            const panels = [...document.querySelectorAll(".pj")];
+            const openPanel = p => panels.forEach(x => x.classList.toggle("open", x === p));
+            panels.forEach(p => {
+                p.tabIndex = 0;
+                ["pointerenter", "focusin", "click"].forEach(n => p.addEventListener(n, () => openPanel(p)));
+            });
+            openPanel(panels[0]);
+
+            /* each heading sets off one firework the first time it appears */
+            if (!reduce) {
+                const greet = new IntersectionObserver(es => es.forEach(e => {
+                    if (!e.isIntersecting) return;
+                    greet.unobserve(e.target);
+                    const r = e.target.getBoundingClientRect();
+                    airLaunch(clamp(r.right + aw * .1, aw * .2, aw * .92), clamp(r.top, 90, ah * .4), clamp(aw * .1, 62, 140));
+                }), { threshold: 1, rootMargin: "0px 0px -18% 0px" });
+                document.querySelectorAll(".sec-title, .ct-big").forEach(t => greet.observe(t));
+            }
+
+            /* ---------- Footer: the drones sign off ---------- */
+            function footerWord() {
+                const host = document.querySelector(".ft-word"), cv = document.createElement("canvas"), g = cv.getContext("2d"), crew = Swarm();
+                const words = ["soudev", String(YEAR)];
+                let w = 0, h = 0, wi = 0, until = 0, now = 0;
+                host.append(cv);
+                const show = (text, speed) => crew.form(sample(text, { x: 0, y: 0, w, h }, 8.4), now, speed, () => [rnd(0, w), h + 10]);
+                const fit = () => {
+                    if (host.clientWidth === w && host.clientHeight === h) return;
+                    w = host.clientWidth; h = host.clientHeight;
+                    if (!w || !h) return;
+                    const d = Math.min(devicePixelRatio || 1, 2);
+                    cv.width = w * d; cv.height = h * d; g.setTransform(d, 0, 0, d, 0, 0);
+                    crew.clear(); until = 0; wi = 0;
+                    if (reduce) { show(words[0], 1); crew.draw(g, 0); }
+                };
+                new ResizeObserver(fit).observe(host); fit();
+                if (!reduce) animate(cv, (dt, T) => {
+                    now = T;
+                    if (T >= until) { show(words[wi], 1); until = T + (wi ? 5 : 9); wi = (wi + 1) % words.length; }
+                    g.clearRect(0, 0, w, h); crew.draw(g, T);
+                });
+            }
+
+            window.NewYear = { thanks: () => finale(12) };
+            if (!reduce) {
+                // the page finishes loading and paints itself behind the scene, so nothing is left to do when the shell bursts
+                NewYear.intro = finishLoad => { finishLoad(); pageReady = true; };
+                opening();
+            }
+        })();
     </script>
 </body>
 
